@@ -1,0 +1,19 @@
+/* About.css */
+.about {
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+  
+  .about-content {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 2rem;
+  }
+  
+  .service {
+    background: #f8f9fa;
+    padding: 1rem;
+    border-radius: 5px;
+    width: 30%;
+  }
+  

@@ -1,0 +1,14 @@
+/* Services.css */
+.services {
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+  
+  .services-content {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 2rem;
+  }
+  
+  /* Add styles for service items */
+  

@@ -1,0 +1,134 @@
+/* Header.css */
+header {
+    background: #f8f9fa;
+  }
+  
+  .top-bar {
+    background: #007bff;
+    color: white;
+    padding: 0.5rem 0;
+    text-align: center;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: white;
+  }
+  
+  .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+  }
+  
+  .navbar ul li a {
+    text-decoration: none;
+    color: #000;
+  }
+  
+  .appointment-btn {
+    background: #ffcc00;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+  }
+  /* Basic Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #f0f0f0; /* Example color */
+    padding: 15px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #333; 
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex; 
+}
+
+.main-nav li {
+    margin-left: 20px;
+}
+
+/* Dropdown Button Styling */
+.dropdown-button {
+    background-color: #4CAF50; /* Example button color */
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Dropdown Menu Styling */
+.dropdown {
+    display: none; /* Hidden by default */
+    position: absolute;
+    background-color: #f9f9f9;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown li {
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+.dropdown li a {
+    color: #333;
+    text-decoration: none;
+    display: block; 
+}
+
+/* Hover Effect and Responsiveness */
+.dropdown-button:hover .dropdown {
+    display: block;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+    .main-nav ul {
+        flex-direction: column; /* Stack navigation vertically */
+    }
+
+    .main-nav li {
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+
+    .dropdown {
+        position: relative; 
+    }
+}
+  
