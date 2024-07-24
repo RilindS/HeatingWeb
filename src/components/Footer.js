@@ -1,14 +1,17 @@
 import React from 'react';
-import '../assets/styles/Footer.css';
+// import '../../assets/styles/Footer.css'
 
-function Footer() {
+const Footer = () => {
   return (
-    <footer>
-      <div className="footer-content">
-        <p>&copy; 2024 Air Care. All rights reserved.</p>
+    <footer className="footer_section">
+      <div className="container">
+        <p>
+          &copy; <span id="displayDateYear"></span> All Rights Reserved By
+          <a href="https://html.design/">Free Html Templates</a>
+        </p>
       </div>
     </footer>
   );
-}
+};
 
 export default Footer;
