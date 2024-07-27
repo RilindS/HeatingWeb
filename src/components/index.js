@@ -3,6 +3,9 @@ import 'font-awesome/css/font-awesome.min.css';
 import React from 'react';
 import '../assets/styles/responsive.css';
 import '../assets/styles/style.css';
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
+
 
 const IndexPage = () => {
   return (
@@ -67,6 +70,7 @@ const IndexPage = () => {
           <div className="row">
             <div className="col-md-6">
               <div className="detail-box">
+                
                 <h1>
                   Repair and <br />
                   Maintenance <br />
@@ -77,10 +81,12 @@ const IndexPage = () => {
                 </p>
                 <a href="#">Contact Us</a>
               </div>
+
+              
             </div>
             <div className="col-md-6">
-              <div className="img-box">
-                <img src="images/slider-img.png" alt="" />
+              <div className="img-box-section">
+                <img src="../../images/slider-img.png" alt=""/>
               </div>
             </div>
           </div>
@@ -92,27 +98,22 @@ const IndexPage = () => {
           <div className="feature_container">
             <div className="box">
               <div className="img-box">
-                <svg height="512" viewBox="0 0 511.995 511.995" width="512" xmlns="http://www.w3.org/2000/svg"></svg>
+              <img src="../../images/heater.png" alt=""/>
               </div>
-              <h5 className="name">Repair</h5>
+              <h5 className="name">HEATING</h5>
             </div>
-            <div className="box active">
+              
+            <div className="box">
               <div className="img-box">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
-                  <path d="M" />
-                </svg>
+              <img src="../../images/air-conditioner.png" alt=""/>
               </div>
-              <h5 className="name">Improve</h5>
+              <h5 className="name">AIR CONDITIONER</h5>
             </div>
             <div className="box">
               <div className="img-box">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
-                  <path d="M62" />
-                  <path d="M" />
-                  <path d="" />
-                </svg>
+               <img src='../../images/s3.png' alt=''/>
               </div>
-              <h5 className="name">Maintain</h5>
+              <h5 className="name">WATER</h5>
             </div>
           </div>
         </div>
@@ -124,13 +125,13 @@ const IndexPage = () => {
             <div className="col-lg-5 col-md-6">
               <div className="detail-box">
                 <h2>About us</h2>
-                <p>dasdas</p>
-                <a href="#">Read More</a>
+                <p>At Firma Simnica, we specialize in maintaining and repairing heating, air conditioning, and water systems. Our expert team ensures your comfort and safety year-round with reliable and efficient service. Trust us to keep your home or business running smoothly.</p>
+                <a href="About.js">Read More</a>
               </div>
             </div>
             <div className="col-lg-7 col-md-6">
               <div className="img-box">
-                <img src="images/about-img.jpg" alt="" />
+                <img src="../../images/about-img.jpg" alt="" />
               </div>
             </div>
           </div>
@@ -142,7 +143,7 @@ const IndexPage = () => {
           <div className="row">
             <div className="col-md-6">
               <div className="img-box">
-                <img src="images/professional-img.png" alt="" />
+                <img src="../../images/professional-img.png" alt="" />
               </div>
             </div>
             <div className="col-md-6">
@@ -151,7 +152,7 @@ const IndexPage = () => {
                   We Provide Professional <br />
                   Home Services.
                 </h2>
-                <p>dasdada</p>
+                <p>We specialize in professional home services for maintaining heaters, air conditioning, and water systems. Our skilled technicians ensure your systems run efficiently and reliably. We are committed to providing top-notch service and ensuring your home remains comfortable all year round. Trust us for all your maintenance needs.</p>
                 <a href="#">Read More</a>
               </div>
             </div>
@@ -168,22 +169,22 @@ const IndexPage = () => {
             <div className="col-sm-6 col-md-4 mx-auto">
               <div className="box">
                 <div className="img-box">
-                  <img src="images/s1.png" alt="" />
+                  <img src="images/heater.png" alt="" />
                 </div>
                 <div className="detail-box">
-                  <h5>Maintenance</h5>
-                  <p>when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal</p>
+                  <h5>Heating</h5>
+                  <p>Our heating maintenance service ensures optimal performance and longevity for your heating system. We conduct thorough inspections and tune-ups to prevent breakdowns, enhance efficiency, and lower energy costs.</p>
                 </div>
               </div>
             </div>
             <div className="col-sm-6 col-md-4 mx-auto">
               <div className="box">
                 <div className="img-box">
-                  <img src="images/s2.png" alt="" />
+                  <img src="images/air-conditioner.png" alt="" />
                 </div>
                 <div className="detail-box">
-                  <h5>Electrical</h5>
-                  <p>when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal</p>
+                  <h5>Air Conditioner</h5>
+                  <p>We perform maintenance to keep your system running efficiently and reliably detailed inspections and tune-ups to prevent malfunctions, improve performance, and reduce energy costs. Rely on us to maintain a cool and comfortable environment in your home.</p>
                 </div>
               </div>
             </div>
@@ -193,15 +194,15 @@ const IndexPage = () => {
                   <img src="images/s3.png" alt="" />
                 </div>
                 <div className="detail-box">
-                  <h5>Plumbing</h5>
-                  <p>when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal</p>
+                  <h5>Water</h5>
+                  <p>Our water systems service offers thorough maintenance to ensure your plumbing and water systems operate smoothly and efficiently. We conduct detailed inspections and preventative measures to avoid issues, enhance performance, and minimize repair costs.</p>
                 </div>
               </div>
             </div>
           </div>
-          <div className="btn-box">
+          {/* <div className="btn-box">
             <a href="#">View More</a>
-          </div>
+          </div> */}
         </div>
       </section>
 
@@ -232,10 +233,7 @@ const IndexPage = () => {
                   </div>
                   <div className="client_text">
                     <p>
-                      chunks as necessary, making this the first true generator on the Internet. It uses a dictionary of
-                      over 200 Latin words, combined with a handful of model sentence structures, to generate Lorem
-                      Ipsum which looks reasonable. The generated Lorem Ipsum is therefore always free from repetition,
-                      injected humour, or non-characteristic words etc.
+                      My problem with air conditioning at my house got fixed thanks to the agile and professional team from Simnica. Great job!
                     </p>
                   </div>
                 </div>
@@ -260,10 +258,7 @@ const IndexPage = () => {
                   </div>
                   <div className="client_text">
                     <p>
-                      chunks as necessary, making this the first true generator on the Internet. It uses a dictionary of
-                      over 200 Latin words, combined with a handful of model sentence structures, to generate Lorem
-                      Ipsum which looks reasonable. The generated Lorem Ipsum is therefore always free from repetition,
-                      injected humour, or non-characteristic words etc.
+                      Excellent work from the team.
                     </p>
                   </div>
                 </div>
@@ -288,10 +283,7 @@ const IndexPage = () => {
                   </div>
                   <div className="client_text">
                     <p>
-                      chunks as necessary, making this the first true generator on the Internet. It uses a dictionary of
-                      over 200 Latin words, combined with a handful of model sentence structures, to generate Lorem
-                      Ipsum which looks reasonable. The generated Lorem Ipsum is therefore always free from repetition,
-                      injected humour, or non-characteristic words etc.
+                      Very friendly and professional from the team.
                     </p>
                   </div>
                 </div>
@@ -301,7 +293,7 @@ const IndexPage = () => {
         </div>
       </section>
 
-      <section className="contact_section layout_padding-bottom">
+      {/* <section className="contact_section layout_padding-bottom">
         <div className="container-fluid">
           <div className="row">
             <div className="col-lg-6 px-0">
@@ -345,92 +337,68 @@ const IndexPage = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
-      <footer className="footer_section">
+<section className="info_section">
         <div className="container">
+          <h4>Get In Touch</h4>
           <div className="row">
-            <div className="col-md-6 col-lg-3 footer-col">
-              <div className="footer_contact">
-                <h4>Reach at..</h4>
-                <div className="contact_link_box">
-                  <a href="#">
-                    <i className="fa fa-map-marker" aria-hidden="true"></i>
-                    <span>Location</span>
-                  </a>
-                  <a href="#">
-                    <i className="fa fa-phone" aria-hidden="true"></i>
-                    <span>Call +01 1234567890</span>
-                  </a>
-                  <a href="#">
-                    <i className="fa fa-envelope" aria-hidden="true"></i>
-                    <span>demo@gmail.com</span>
-                  </a>
+            <div className="col-lg-10 mx-auto">
+              <div className="info_items">
+                <div className="row">
+                  <div className="col-md-4">
+                    <a href="">
+                      <div className="item">
+                        <div className="img-box">
+                          <i className="fa fa-map-marker" aria-hidden="true"></i>
+                        </div>
+                        <p>Lorem Ipsum is simply dummy text</p>
+                      </div>
+                    </a>
+                  </div>
+                  <div className="col-md-4">
+                    <a href="">
+                      <div className="item">
+                        <div className="img-box">
+                          <i className="fa fa-phone" aria-hidden="true"></i>
+                        </div>
+                        <p>+02 1234567890</p>
+                      </div>
+                    </a>
+                  </div>
+                  <div className="col-md-4">
+                    <a href="">
+                      <div className="item">
+                        <div className="img-box">
+                          <i className="fa fa-envelope" aria-hidden="true"></i>
+                        </div>
+                        <p>demo@gmail.com</p>
+                      </div>
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
-            <div className="col-md-6 col-lg-3 footer-col">
-              <div className="footer_detail">
-                <h4>About</h4>
-                <p>
-                  Necessary, making this the first true generator on the Internet. It uses a dictionary of over 200 Latin words, combined with a handful of model sentence structures.
-                </p>
-                <div className="footer_social">
-                  <a href="#">
-                    <i className="fa fa-facebook" aria-hidden="true"></i>
-                  </a>
-                  <a href="#">
-                    <i className="fa fa-twitter" aria-hidden="true"></i>
-                  </a>
-                  <a href="#">
-                    <i className="fa fa-linkedin" aria-hidden="true"></i>
-                  </a>
-                  <a href="#">
-                    <i className="fa fa-instagram" aria-hidden="true"></i>
-                  </a>
-                  <a href="#">
-                    <i className="fa fa-pinterest" aria-hidden="true"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="col-md-6 col-lg-3 footer-col">
-              <div className="map_container">
-                <div className="map-responsive">
-                  <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.871780692726!2d-74.00601508459363!3d40.712775779331155!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a3167c95b65%3A0x2e35a04f591e32f2!2sFinancial%20District%2C%20New%20York%2C%20NY%2010007!5e0!3m2!1sen!2sus!4v1629279222550!5m2!1sen!2sus"
-                    width="400"
-                    height="300"
-                    style={{ border: 0 }}
-                    allowFullScreen=""
-                    loading="lazy"
-                    title="Google Maps"
-                  ></iframe>
-                </div>
-              </div>
-            </div>
-            <div className="col-md-6 col-lg-3 footer-col">
-              <div className="footer_form">
-                <h4>Sign Up for Newsletter</h4>
-                <form action="#">
-                  <input type="email" placeholder="Enter your email" />
-                  <button type="submit">Subscribe</button>
-                </form>
-              </div>
-            </div>
-          </div>
-          <div className="footer-info">
-            <p>
-              &copy; <span id="displayYear"></span> All Rights Reserved By
-              <a href="#">Free Html Templates</a>
-            </p>
-            <p>
-              &copy; <span id="displayYear"></span> Distributed By
-              <a href="#">Themewagon</a>
-            </p>
           </div>
         </div>
-      </footer>
+        <div className="social-box">
+          <h4>Follow Us</h4>
+          <div className="box">
+            <a href="">
+              <i className="fa fa-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="">
+              <i className="fa fa-twitter" aria-hidden="true"></i>
+            </a>
+            <a href="">
+              <i className="fa fa-youtube" aria-hidden="true"></i>
+            </a>
+            <a href="">
+              <i className="fa fa-instagram" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </section>
 
       <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
       <script type="text/javascript" src="js/bootstrap.js"></script>

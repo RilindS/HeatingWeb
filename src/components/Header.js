@@ -15,7 +15,7 @@ const Header = ({ title }) => {
             <a href="">
               <i className="fa fa-envelope" aria-hidden="true"></i>
               <span>
-                Email : demo@gmail.com
+                firmasimnica@gmail.com
               </span>
             </a>
           </div>
@@ -42,7 +42,7 @@ const Header = ({ title }) => {
                 <li className="nav-item">
                   <a className="nav-link" href="/about"> About</a>
                 </li>
-                <li className="nav-item active">
+                <li className="nav-item ">
                   <a className="nav-link" href="/services">Services</a>
                 </li>
                 <li className="nav-item">

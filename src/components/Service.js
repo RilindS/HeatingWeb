@@ -20,40 +20,40 @@ const Services = () => {
             <div className="col-sm-6 col-md-4 mx-auto">
               <div className="box">
                 <div className="img-box">
-                  <img src="images/s1.png" alt="Maintenance" />
+                  <img src="images/heater.png" alt="" />
                 </div>
                 <div className="detail-box">
-                  <h5>Maintenance</h5>
-                  <p>when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal</p>
+                  <h5>Heating</h5>
+                  <p>Our heating maintenance service ensures optimal performance and longevity for your heating system. We conduct thorough inspections and tune-ups to prevent breakdowns, enhance efficiency, and lower energy costs.</p>
                 </div>
               </div>
             </div>
             <div className="col-sm-6 col-md-4 mx-auto">
               <div className="box">
                 <div className="img-box">
-                  <img src="images/s2.png" alt="Electrical" />
+                  <img src="images/air-conditioner.png" alt="" />
                 </div>
                 <div className="detail-box">
-                  <h5>Electrical</h5>
-                  <p>when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal</p>
+                  <h5>Air Conditioner</h5>
+                  <p>We perform maintenance to keep your system running efficiently and reliably detailed inspections and tune-ups to prevent malfunctions, improve performance, and reduce energy costs. Rely on us to maintain a cool and comfortable environment in your home.</p>
                 </div>
               </div>
             </div>
             <div className="col-sm-6 col-md-4 mx-auto">
               <div className="box">
                 <div className="img-box">
-                  <img src="images/s3.png" alt="Plumbing" />
+                  <img src="images/s3.png" alt="" />
                 </div>
                 <div className="detail-box">
-                  <h5>Plumbing</h5>
-                  <p>when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal</p>
+                  <h5>Water</h5>
+                  <p>Our water systems service offers thorough maintenance to ensure your plumbing and water systems operate smoothly and efficiently. We conduct detailed inspections and preventative measures to avoid issues, enhance performance, and minimize repair costs.</p>
                 </div>
               </div>
             </div>
           </div>
-          <div className="btn-box">
-            <a href="">View More</a>
-          </div>
+          {/* <div className="btn-box">
+            <a href="#">View More</a>
+          </div> */}
         </div>
       </section>
 

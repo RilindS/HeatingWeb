@@ -54,7 +54,7 @@ const About = () => {
           <div className="container-fluid">
             <nav className="navbar navbar-expand-lg custom_nav-container">
               <a className="navbar-brand" href="index.html">
-                <span>Inance</span>
+                <span>Simnica</span>
               </a>
               <button className="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
                 <span className=""> </span>
@@ -95,8 +95,8 @@ const About = () => {
             <div className="col-lg-7 col-md-6">
               <div className="img-box">
                 <Slider {...settings}>
-                  <div><img src="images/about-img1.jpg" alt="About 1" /></div>
-                  <div><img src="images/about-img2.jpg" alt="About 2" /></div>
+                  <div><img src="images/about-img.png" alt="About 1" /></div>
+                  {/* <div><img src="images/about-img2.jpg" alt="About 2" /></div> */}
                   {/* Add more slides as needed */}
                 </Slider>
               </div>
