@@ -19,21 +19,21 @@ const IndexPage = () => {
               <div className="detail-box">
                 
                 <h1>
-                  Repair and <br />
-                  Maintenance <br />
-                  Services
+                Ihr zuverlässiger <br />
+                Partner für Heizung <br />
+                und Sanitär! 
                 </h1>
                 <p>
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui harum voluptatem adipisci. Quos molestiae saepe dicta nobis pariatur, tempora iusto, ad possimus soluta hic praesentium mollitia consequatur beatae, aspernatur culpa.
+                Ganz gleich, ob es sich um Neubauten, Renovierungen oder Wartungsarbeiten handelt - ich stehe Ihnen zur Verfügung! Ich offeriere Ihnen maßgeschneiderte Lösungen im Bereich Heizung und Sanitärtechnik.
                 </p>
-                <a href="/about">Contact Us</a>
+                <a href="/about">kontaktieren Sie uns!</a>
               </div>
 
               
             </div>
             <div className="col-md-6">
               <div className="img-box-section">
-                <img src="../../images/slider-img.png" alt=""/>
+                 <img src="../../images/logoMain.jpg" alt=""/> 
               </div>
             </div>
           </div>
@@ -47,20 +47,20 @@ const IndexPage = () => {
               <div className="img-box">
               <img src="../../images/heater.png" alt=""/>
               </div>
-              <h5 className="name" href="/about">HEATING</h5>
+              <h5 className="name" href="/about">HEIZUNG</h5>
             </div>
               
             <div className="box">
               <div className="img-box">
               <img src="../../images/air-conditioner.png" alt=""/>
               </div>
-              <h5 className="name">AIR CONDITIONER</h5>
+              <h5 className="name">KLIMATECHNIK</h5>
             </div>
             <div className="box">
               <div className="img-box">
                <img src='../../images/s3.png' alt=''/>
               </div>
-              <h5 className="name">WATER</h5>
+              <h5 className="name">Sanitär</h5>
             </div>
           </div>
         </div>
@@ -71,9 +71,9 @@ const IndexPage = () => {
           <div className="row">
             <div className="col-lg-5 col-md-6">
               <div className="detail-box">
-                <h2>About us</h2>
-                <p>At Firma Simnica, we specialize in maintaining and repairing heating, air conditioning, and water systems. Our expert team ensures your comfort and safety year-round with reliable and efficient service. Trust us to keep your home or business running smoothly.</p>
-                <a href="About.js">Read More</a>
+                <h2>Über uns</h2>
+                <p>Bei Firma Simnica sind wir auf die Wartung und Reparatur von Heizungen und Sanitäranlagen spezialisiert. Unser Meister sorgt das ganze Jahr über mit zuverlässigem und effizientem Service für Ihren Komfort und Ihre Sicherheit.</p>
+                <a href="/about">Erfahren Sie mehr</a>
               </div>
             </div>
             <div className="col-lg-7 col-md-6">
@@ -100,60 +100,16 @@ const IndexPage = () => {
                   Home Services.
                 </h2>
                 <p>We specialize in professional home services for maintaining heaters, air conditioning, and water systems. Our skilled technicians ensure your systems run efficiently and reliably. We are committed to providing top-notch service and ensuring your home remains comfortable all year round. Trust us for all your maintenance needs.</p>
-                <a href="#">Read More</a>
+                <a href="/services">Read More</a>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="service_section layout_padding">
-        <div className="container">
-          <div className="heading_container heading_center">
-            <h2>Our Services</h2>
-          </div>
-          <div className="row">
-            <div className="col-sm-6 col-md-4 mx-auto">
-              <div className="box">
-                <div className="img-box">
-                  <img src="images/heater.png" alt="" />
-                </div>
-                <div className="detail-box">
-                  <h5>Heating</h5>
-                  <p>Our heating maintenance service ensures optimal performance and longevity for your heating system. We conduct thorough inspections and tune-ups to prevent breakdowns, enhance efficiency, and lower energy costs.</p>
-                </div>
-              </div>
-            </div>
-            <div className="col-sm-6 col-md-4 mx-auto">
-              <div className="box">
-                <div className="img-box">
-                  <img src="images/air-conditioner.png" alt="" />
-                </div>
-                <div className="detail-box">
-                  <h5>Air Conditioner</h5>
-                  <p>We perform maintenance to keep your system running efficiently and reliably detailed inspections and tune-ups to prevent malfunctions, improve performance, and reduce energy costs. Rely on us to maintain a cool and comfortable environment in your home.</p>
-                </div>
-              </div>
-            </div>
-            <div className="col-sm-6 col-md-4 mx-auto">
-              <div className="box">
-                <div className="img-box">
-                  <img src="images/s3.png" alt="" />
-                </div>
-                <div className="detail-box">
-                  <h5>Water</h5>
-                  <p>Our water systems service offers thorough maintenance to ensure your plumbing and water systems operate smoothly and efficiently. We conduct detailed inspections and preventative measures to avoid issues, enhance performance, and minimize repair costs.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-          {/* <div className="btn-box">
-            <a href="#">View More</a>
-          </div> */}
-        </div>
-      </section>
+      {/*  */}
 
-      <section className="client_section">
+      {/* <section className="client_section">
         <div className="container">
           <div className="heading_container heading_center">
             <h2>What Our Clients Say</h2>
@@ -238,53 +194,9 @@ const IndexPage = () => {
             </div>
           </div>
         </div>
-      </section>
-
-      {/* <section className="contact_section layout_padding-bottom">
-        <div className="container-fluid">
-          <div className="row">
-            <div className="col-lg-6 px-0">
-              <div className="map_container">
-                <div className="map-responsive">
-                  <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.871780692726!2d-74.00601508459363!3d40.712775779331155!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a3167c95b65%3A0x2e35a04f591e32f2!2sFinancial%20District%2C%20New%20York%2C%20NY%2010007!5e0!3m2!1sen!2sus!4v1629279222550!5m2!1sen!2sus"
-                    width="600"
-                    height="450"
-                    style={{ border: 0 }}
-                    allow
-                    loading="lazy"
-                    title="Google Maps"
-                  ></iframe>
-                </div>
-              </div>
-            </div>
-            <div className="col-lg-6">
-              <div className="contact_form-container">
-                <div className="heading_container">
-                  <h2>Contact Us</h2>
-                </div>
-                <form action="">
-                  <div>
-                    <input type="text" placeholder="Full Name" />
-                  </div>
-                  <div>
-                    <input type="email" placeholder="Email" />
-                  </div>
-                  <div>
-                    <input type="text" placeholder="Phone Number" />
-                  </div>
-                  <div>
-                    <input type="text" className="message-box" placeholder="Message" />
-                  </div>
-                  <div className="d-flex">
-                    <button type="submit">Send</button>
-                  </div>
-                </form>
-              </div>
-            </div>
-          </div>
-        </div>
       </section> */}
+
+     
 
 <section className="info_section">
         <div className="container">
@@ -299,7 +211,7 @@ const IndexPage = () => {
                         <div className="img-box">
                           <i className="fa fa-map-marker" aria-hidden="true"></i>
                         </div>
-                        <p>Lorem Ipsum is simply dummy text</p>
+                        <p>August-Lämmle-Straße 21, 72766 Reutlingen</p>
                       </div>
                     </a>
                   </div>
@@ -309,7 +221,7 @@ const IndexPage = () => {
                         <div className="img-box">
                           <i className="fa fa-phone" aria-hidden="true"></i>
                         </div>
-                        <p>+02 1234567890</p>
+                        <p>+49 15754652558</p>
                       </div>
                     </a>
                   </div>
@@ -319,7 +231,7 @@ const IndexPage = () => {
                         <div className="img-box">
                           <i className="fa fa-envelope" aria-hidden="true"></i>
                         </div>
-                        <p>demo@gmail.com</p>
+                        <p>simnica-shk@web.de</p>
                       </div>
                     </a>
                   </div>
@@ -328,23 +240,23 @@ const IndexPage = () => {
             </div>
           </div>
         </div>
-        <div className="social-box">
-          <h4>Follow Us</h4>
-          <div className="box">
-            <a href="">
-              <i className="fa fa-facebook" aria-hidden="true"></i>
-            </a>
-            <a href="">
-              <i className="fa fa-twitter" aria-hidden="true"></i>
-            </a>
-            <a href="">
-              <i className="fa fa-youtube" aria-hidden="true"></i>
-            </a>
-            <a href="">
-              <i className="fa fa-instagram" aria-hidden="true"></i>
-            </a>
-          </div>
-        </div>
+          {/* <div className="social-box">
+            <h4>Follow Us</h4>
+            <div className="box">
+              <a href="">
+                <i className="fa fa-facebook" aria-hidden="true"></i>
+              </a>
+              <a href="">
+                <i className="fa fa-twitter" aria-hidden="true"></i>
+              </a>
+              <a href="">
+                <i className="fa fa-youtube" aria-hidden="true"></i>
+              </a>
+              <a href="">
+                <i className="fa fa-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div> */}
       </section>
 
       <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
