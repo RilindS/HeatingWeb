@@ -4,7 +4,6 @@ import './App.css';
 import About from './components/About';
 import Footer from './components/Footer';
 import Header from './components/Header';
-import Hero from './components/Hero';
 import Services from './components/Service';
 import Contact from './components/contactUs';
 import Index from './components/index';
@@ -16,7 +15,7 @@ function App() {
       <div className="App">
         <Header />
         <Routes>
-          <Route path="/" element={<Hero />} />
+          <Route path="/" element={<Index />} />
           <Route path="/about" element={<About />} />
           <Route path="/services" element={<Services />} />
           <Route path="/footer" element={<Footer />} />

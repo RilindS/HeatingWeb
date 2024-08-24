@@ -15,7 +15,7 @@ const Header = ({ title }) => {
             <a href="">
               <i className="fa fa-envelope" aria-hidden="true"></i>
               <span>
-                firmasimnica@gmail.com
+              simnica-shk@web.de
               </span>
             </a>
           </div>

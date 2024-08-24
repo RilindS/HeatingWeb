@@ -1,117 +1,112 @@
-import 'bootstrap/dist/css/bootstrap.min.css'; // Import Bootstrap CSS
+import 'bootstrap/dist/css/bootstrap.min.css';
+import emailjs from 'emailjs-com';
 import 'font-awesome/css/font-awesome.min.css';
-import React from 'react';
-// import './ContactUs.css'; // Import your custom CSS file
+import React, { useState } from 'react';
 import '../assets/styles/style.css';
 
-
 const ContactUs = () => {
+  const [formData, setFormData] = useState({
+    name: '',
+    phone: '',
+    email: '',
+    message: '',
+  });
+
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setFormData({
+      ...formData,
+      [name]: value,
+    });
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+
+    // EmailJS configuration
+    emailjs.send(
+      'your_service_id', // Replace with your EmailJS service ID
+      'your_template_id', // Replace with your EmailJS template ID
+      formData,
+      'your_user_id' // Replace with your EmailJS user ID
+    )
+    .then((result) => {
+      console.log('Email sent successfully:', result.text);
+      alert('Message sent successfully!');
+    })
+    .catch((error) => {
+      console.error('Error sending email:', error);
+      alert('Failed to send message. Please try again later.');
+    });
+  };
+
   return (
     <div>
-      <div className="hero_area">
-       
-      </div>
+      <div className="hero_area"></div>
 
       <section className="contact_section layout_padding">
         <div className="container">
           <div className="heading_container">
-            <h2>Contact Us</h2>
+            <h2>kontaktieren Sie uns</h2>
           </div>
           <div className="row">
             <div className="col-md-6">
-              <form action="">
-                <div>
-                  <input type="text" placeholder="Name" />
+              <form onSubmit={handleSubmit}>
+                <div className="mb-3">
+                  <input
+                    type="text"
+                    className="form-control"
+                    placeholder="Name"
+                    name="name"
+                    value={formData.name}
+                    onChange={handleChange}
+                    required
+                  />
                 </div>
-                <div>
-                  <input type="text" placeholder="Phone Number" />
+                <div className="mb-3">
+                  <input
+                    type="text"
+                    className="form-control"
+                    placeholder="Telefon"
+                    name="phone"
+                    value={formData.phone}
+                    onChange={handleChange}
+                    required
+                  />
                 </div>
-                <div>
-                  <input type="email" placeholder="Email" />
+                <div className="mb-3">
+                  <input
+                    type="email"
+                    className="form-control"
+                    placeholder="Email"
+                    name="email"
+                    value={formData.email}
+                    onChange={handleChange}
+                    required
+                  />
                 </div>
-                <div>
-                  <input type="text" className="message-box" placeholder="Message" />
+                <div className="mb-3">
+                  <textarea
+                    className="form-control"
+                    placeholder="Message"
+                    name="message"
+                    value={formData.message}
+                    onChange={handleChange}
+                    required
+                    rows="4"
+                  ></textarea>
                 </div>
                 <div className="d-flex">
-                  <button>SEND</button>
+                  <button type="submit" className="btn btn-primary">Send</button>
                 </div>
               </form>
             </div>
-            <div className="col-md-6">
-              <div className="map_container">
-                <div className="map">
-                  <div id="googleMap" style={{ width: '100%', height: '100%' }}></div>
-                </div>
-              </div>
-            </div>
+          
           </div>
         </div>
       </section>
-
-      <section className="info_section">
-        <div className="container">
-          <h4>Get In Touch</h4>
-          <div className="row">
-            <div className="col-lg-10 mx-auto">
-              <div className="info_items">
-                <div className="row">
-                  <div className="col-md-4">
-                    <a href="">
-                      <div className="item">
-                        <div className="img-box">
-                          <i className="fa fa-map-marker" aria-hidden="true"></i>
-                        </div>
-                        <p>Lorem Ipsum is simply dummy text</p>
-                      </div>
-                    </a>
-                  </div>
-                  <div className="col-md-4">
-                    <a href="">
-                      <div className="item">
-                        <div className="img-box">
-                          <i className="fa fa-phone" aria-hidden="true"></i>
-                        </div>
-                        <p>+02 1234567890</p>
-                      </div>
-                    </a>
-                  </div>
-                  <div className="col-md-4">
-                    <a href="">
-                      <div className="item">
-                        <div className="img-box">
-                          <i className="fa fa-envelope" aria-hidden="true"></i>
-                        </div>
-                        <p>demo@gmail.com</p>
-                      </div>
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div className="social-box">
-          <h4>Follow Us</h4>
-          <div className="box">
-            <a href="">
-              <i className="fa fa-facebook" aria-hidden="true"></i>
-            </a>
-            <a href="">
-              <i className="fa fa-twitter" aria-hidden="true"></i>
-            </a>
-            <a href="">
-              <i className="fa fa-youtube" aria-hidden="true"></i>
-            </a>
-            <a href="">
-              <i className="fa fa-instagram" aria-hidden="true"></i>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      
     </div>
   );
-}
+};
 
 export default ContactUs;

@@ -36,6 +36,7 @@ const About = () => {
     <div className="hero_area">
       {/* header section starts */}
       <header className="header_section">
+        
        
         <div className="header_bottom">
           <div className="container-fluid">
@@ -63,77 +64,32 @@ const About = () => {
           <div className="row">
             <div className="col-lg-5 col-md-6">
               <div className="detail-box">
-                <h2>About us</h2>
-                <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised</p>
-                <a href="#">Read More</a>
+                <h2>Über uns</h2>
+                <p> Willkommen bei Firma SIMNICA - Ihrem zuverlässigen Partner für effiziente Heizlö-sungen! Bei mir finden Sie die passende Lösung für Ihr Heizsystem. Firma Simnica besteht aus hochqualifizierten Fachleuten, die sich leidenschaftlich für ihre Arbeit engagieren. Ich lege großen Wert auf individuelle Beratung und maßgeschneiderte Lösungen, die genau auf Ihre Bedürfnisse abgestimmt sind. Durch den Einsatz modernster Technologien und energiesparender Systeme sorge ich dafür, dass Sie in Ihrem Zuhause oder Ihrem Unternehmen jederzeit ein angenehmes Klima genießen können. Kundenzufriedenheit hat bei mir oberste Priorität. Deshalb setze ich auf hochwertige Produkte, eine sorgfältige Ausführung und einen zuverlässigen Service. Bei Firma SIMNICA bin ich überzeugt, dass eine gut funktionierende Heizung mehr ist, als nur ein technisches Gerät - sie trägt wesentlich zu Ihrem Wohlbefinden bei. Lassen Sie uns gemeinsam für eine behagliche Wärme in Ihrem Zuhause sorgen! 
+
+
+Kontaktieren Sie mich gerne für ein unverbindliches Beratungsgespräch. Ich freue mich darauf, Ihnen mit Rat und Tat zur Seite zu stehen!</p>
+                {/* <a href="#">Read More</a> */}
               </div>
             </div>
             <div className="col-lg-7 col-md-6">
               <div className="img-box">
                 <Slider {...settings}>
-                  <div><img src="images/logo.png" alt="About 1" /></div>
-                  <div><img src="images/client-2.jpg" alt="About 1" /></div>
+                  {/* <div><img src="images/logo.png" alt="About 1" /></div>
+                  <div><img src="images/logoMain.jpg" alt="About 1" /></div>
+                  <img src="../../images/logoMain.jpg" alt=""/>  */}
+
 
                   
                 </Slider>
+                
               </div>
             </div>
           </div>
         </div>
       </section>
     
-      <section className="info_section">
-  <div className="container">
-    <h4>Get In Touch</h4>
-    <div className="row">
-      <div className="col-lg-10 mx-auto">
-        <div className="info_items">
-          <div className="row">
-            <div className="col-md-4">
-              <a href="https://www.google.com/maps/search/?api=1&query=40.712776,-74.005974" target="_blank" rel="noopener noreferrer">
-                <div className="item">
-                  <div className="img-box">
-                    <i className="fa fa-map-marker" aria-hidden="true"></i>
-                  </div>
-                  <p>Lorem Ipsum is simply dummy text</p>
-                </div>
-              </a>
-            </div>
-            <div className="col-md-4">
-              <a href="tel:+021234567890">
-                <div className="item">
-                  <div className="img-box">
-                    <i className="fa fa-phone" aria-hidden="true"></i>
-                  </div>
-                  <p>+02 1234567890</p>
-                </div>
-              </a>
-            </div>
-            <div className="col-md-4">
-              <a href="mailto:simnica@gmail.com">
-                <div className="item">
-                  <div className="img-box">
-                    <i className="fa fa-envelope" aria-hidden="true"></i>
-                  </div>
-                  <p>simnica@gmail.com</p>
-                </div>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div className="social-box">
-    <h4>Follow Us</h4>
-    <div className="box">
-      <a href="#"><i className="fa fa-facebook" aria-hidden="true"></i></a>
-      <a href="#"><i className="fa fa-twitter" aria-hidden="true"></i></a>
-      <a href="#"><i className="fa fa-youtube" aria-hidden="true"></i></a>
-      <a href="#"><i className="fa fa-instagram" aria-hidden="true"></i></a>
-    </div>
-  </div>
-</section>
+      
 
     </div>
   );
