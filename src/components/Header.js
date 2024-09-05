@@ -6,16 +6,16 @@ const Header = ({ title }) => {
       <div className="header_top">
         <div className="container-fluid">
           <div className="contact_nav">
-            <a >
+            <a href="tel:+1234567890">
               {/* <i className="fa fa-phone" aria-hidden="true"></i> */}
               <span>
                 FIRMA SIMNICA
               </span>
             </a>
-            <a >
+            <a href="mailto:simnica-shk@web.de">
               <i className="fa fa-envelope" aria-hidden="true"></i>
               <span>
-              simnica-shk@web.de
+                simnica-shk@web.de
               </span>
             </a>
           </div>
@@ -23,7 +23,7 @@ const Header = ({ title }) => {
       </div>
       <div className="header_bottom">
         <div className="container-fluid">
-          <nav className="navbar navbar-expand-lg custom_nav-container ">
+          <nav className="navbar navbar-expand-lg custom_nav-container">
             <a className="navbar-brand" href="index.html">
               <span>
                 {title}
@@ -35,14 +35,14 @@ const Header = ({ title }) => {
             </button>
 
             <div className="collapse navbar-collapse" id="navbarSupportedContent">
-              <ul className="navbar-nav ">
-                <li className="nav-item ">
+              <ul className="navbar-nav">
+                <li className="nav-item">
                   <a className="nav-link" href="/index">Home <span className="sr-only">(current)</span></a>
                 </li>
                 <li className="nav-item">
-                  <a className="nav-link" href="/about"> Über uns</a>
+                  <a className="nav-link" href="/about">Über uns</a>
                 </li>
-                <li className="nav-item ">
+                <li className="nav-item">
                   <a className="nav-link" href="/services">Dienstleistungen</a>
                 </li>
                 <li className="nav-item">
