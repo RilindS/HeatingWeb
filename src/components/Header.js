@@ -6,13 +6,13 @@ const Header = ({ title }) => {
       <div className="header_top">
         <div className="container-fluid">
           <div className="contact_nav">
-            <a href="">
+            <a >
               {/* <i className="fa fa-phone" aria-hidden="true"></i> */}
               <span>
                 FIRMA SIMNICA
               </span>
             </a>
-            <a href="">
+            <a >
               <i className="fa fa-envelope" aria-hidden="true"></i>
               <span>
               simnica-shk@web.de
