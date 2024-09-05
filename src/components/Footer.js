@@ -56,8 +56,8 @@ const Footer = () => {
         </div>
       </div>
     </div>
-    <h4/>
-  </div><div className="container">
+  </div>
+  <div className="container">
         <p>
           &copy; <span id="displayDateYear"></span> All Rights Reserved 
           
