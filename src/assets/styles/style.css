@@ -226,7 +226,7 @@ a:focus {
 }
 
 .custom_nav-container .navbar-toggler[aria-expanded="true"] .s-2 {
-  display: none;
+  display: true;
 }
 
 .custom_nav-container .navbar-toggler[aria-expanded="true"] .s-3 {

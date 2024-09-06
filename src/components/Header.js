@@ -13,10 +13,10 @@ const Header = ({ title }) => {
       <div className="header_top">
         <div className="container-fluid">
           <div className="contact_nav">
-            <a href="tel:+1234567890">
+            <a href="tel:+1234567890" aria-label="Call us">
               <span>FIRMA SIMNICA</span>
             </a>
-            <a href="mailto:simnica-shk@web.de">
+            <a href="mailto:simnica-shk@web.de" aria-label="Email us">
               <i className="fa fa-envelope" aria-hidden="true"></i>
               <span>simnica-shk@web.de</span>
             </a>
@@ -26,9 +26,9 @@ const Header = ({ title }) => {
       <div className="header_bottom">
         <div className="container-fluid">
           <nav className="navbar navbar-expand-lg custom_nav-container">
-            <a className="navbar-brand" onClick={() => handleNavigation('/index')} style={{ cursor: 'pointer' }}>
+            <button className="navbar-brand" onClick={() => handleNavigation('/index')}>
               <span>{title}</span>
-            </a>
+            </button>
 
             <button className="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
               <span className="navbar-toggler-icon"></span>

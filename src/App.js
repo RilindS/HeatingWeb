@@ -1,3 +1,5 @@
+import 'bootstrap/dist/css/bootstrap.min.css';
+import 'bootstrap/dist/js/bootstrap.bundle.min';
 import React from 'react';
 import { Route, BrowserRouter as Router, Routes } from 'react-router-dom';
 import './App.css';
@@ -9,10 +11,13 @@ import Contact from './components/contactUs';
 import Index from './components/index';
 
 
+
 function App() {
   return (
+    
     <Router>
       <div className="App">
+        
         <Header />
         <Routes>
           <Route path="/" element={<Index />} />
