@@ -10,8 +10,8 @@ import '../assets/styles/style.css';
 const IndexPage = () => {
   const navigate = useNavigate(); // React Router hook for navigation
 
-  const handleBoxClick = () => {
-    navigate('/services'); // Navigate to the services page
+  const handleNavigation = (path) => {
+    navigate(path); // Navigate to the specified path
   };
 
   return (
@@ -29,7 +29,7 @@ const IndexPage = () => {
                 <p>
                   Ganz gleich, ob es sich um Neubauten, Renovierungen oder Wartungsarbeiten handelt - ich stehe Ihnen zur Verfügung! Ich offeriere Ihnen maßgeschneiderte Lösungen im Bereich Heizung und Sanitärtechnik.
                 </p>
-                <a href="/contact">kontaktieren Sie uns!</a>
+                <button onClick={() => handleNavigation('/contact')} className="btn btn-primary">kontaktieren Sie uns!</button>
               </div>
             </div>
             {/* <div className="col-md-6">
@@ -44,14 +44,14 @@ const IndexPage = () => {
       <section className="feature_section">
         <div className="container">
           <div className="feature_container">
-            <div className="box" onClick={handleBoxClick} style={{ cursor: 'pointer' }}>
+            <div className="box" onClick={() => handleNavigation('/services')} style={{ cursor: 'pointer' }}>
               <div className="img-box">
                 <img src="../../images/heater.png" alt="Heizung" />
               </div>
               <h5 className="name">HEIZUNG</h5>
             </div>
 
-            <div className="box" onClick={handleBoxClick} style={{ cursor: 'pointer' }}>
+            <div className="box" onClick={() => handleNavigation('/services')} style={{ cursor: 'pointer' }}>
               <div className="img-box">
                 <img src='../../images/s3.png' alt='Sanitär' />
               </div>
@@ -68,7 +68,7 @@ const IndexPage = () => {
               <div className="detail-box">
                 <h2>Über uns</h2>
                 <p>Bei Firma Simnica sind wir auf die Wartung und Reparatur von Heizungen und Sanitäranlagen spezialisiert. Unser Meister sorgt das ganze Jahr über mit zuverlässigem und effizientem Service für Ihren Komfort und Ihre Sicherheit.</p>
-                <a href="/about">Erfahren Sie mehr</a>
+                <button onClick={() => handleNavigation('/about')} className="btn btn-primary">Erfahren Sie mehr</button>
               </div>
             </div>
             {/* <div className="col-lg-7 col-md-6">
