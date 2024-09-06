@@ -312,7 +312,7 @@ a:focus {
 
 .slider_section .detail-box {
   width: 120%;
-  padding-right: 20px;
+  padding-right: 230px;
   padding-bottom: 90px;
   text-align: left;
 }
@@ -351,8 +351,8 @@ a:focus {
 }
 
 .feature_section {
-  -webkit-transform: translateY(-50%);
-          transform: translateY(-50%);
+  -webkit-transform: translateY(-10%);
+          transform: translateY(-20%);
 }
 
 .feature_section .feature_container {
@@ -388,11 +388,11 @@ a:focus {
 
 .feature_section .feature_container .box .img-box {
   width: 90px;
-  height: 120px;
+  height: 100px;
 }
 
 .feature_section .feature_container .box .img-box img {
-  width: 100%;
+  width: 110%;
   height: auto;
   max-height: 100%;
   fill: #726dae;
@@ -405,7 +405,7 @@ a:focus {
 }
 
 .feature_section .feature_container .box .name {
-  margin-top: 20px;
+  margin-top: 10px;
   text-transform: uppercase;
   font-family: 'Merriweather Sans', sans-serif;
   margin-bottom: 0;
@@ -759,14 +759,6 @@ a:focus {
   height: 100%;
 }
 
-
-
-
-
-
-
-
-
 .info_section {
   padding: 75px 0;
   background-color: #0a0f43;
@@ -833,8 +825,3 @@ a:focus {
   height: 1px;
   background-color: #fff;
 }
-
-
-
-/* end footer section*/
-/*# sourceMappingURL=style.css.map */

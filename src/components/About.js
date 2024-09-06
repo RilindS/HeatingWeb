@@ -1,7 +1,6 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'font-awesome/css/font-awesome.min.css';
 import React, { useEffect } from 'react';
-import Slider from 'react-slick';
 import 'slick-carousel/slick/slick-theme.css';
 import 'slick-carousel/slick/slick.css';
 import '../assets/styles/responsive.css';
@@ -56,9 +55,7 @@ const About = () => {
           </div>
         </div>
       </header>
-      {/* end header section */}
-
-      {/* about section */}
+      
       <section className="about_section layout_padding">
         <div className="container">
           <div className="row">
@@ -74,14 +71,14 @@ Kontaktieren Sie mich gerne für ein unverbindliches Beratungsgespräch. Ich fre
             </div>
             <div className="col-lg-7 col-md-6">
               <div className="img-box">
-                <Slider {...settings}>
+                {/* <Slider {...settings}> */}
                   {/* <div><img src="images/logo.png" alt="About 1" /></div>
                   <div><img src="images/logoMain.jpg" alt="About 1" /></div>
                   <img src="../../images/logoMain.jpg" alt=""/>  */}
 
 
                   
-                </Slider>
+                {/* </Slider> */}
                 
               </div>
             </div>

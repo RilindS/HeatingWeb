@@ -32,11 +32,11 @@ const IndexPage = () => {
                 <a href="/contact">kontaktieren Sie uns!</a>
               </div>
             </div>
-            <div className="col-md-6">
+            {/* <div className="col-md-6">
               <div className="img-box-section">
                 <img src="../../images/logoMain.jpg" alt="Logo" />
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
@@ -71,11 +71,11 @@ const IndexPage = () => {
                 <a href="/about">Erfahren Sie mehr</a>
               </div>
             </div>
-            <div className="col-lg-7 col-md-6">
+            {/* <div className="col-lg-7 col-md-6">
               <div className="img-box">
                 <img src="../../images/about-img.jpg" alt="Über uns" />
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
