@@ -8,13 +8,13 @@ import '../assets/styles/responsive.css';
 import '../assets/styles/style.css';
 
 // JavaScript for Google Maps
-const loadGoogleMaps = () => {
-  const script = document.createElement('script');
-  script.src = `https://maps.googleapis.com/maps/api/js?key=AIzaSyB5ZulwXuB6Biz6WCNpwPvbVksLywMGOoI&callback=myMap`;
-  script.async = true;
-  script.defer = true;
-  document.body.appendChild(script);
-};
+// const loadGoogleMaps = () => {
+//   const script = document.createElement('script');
+//   script.src = `https://maps.googleapis.com/maps/api/js?key=AIzaSyB5ZulwXuB6Biz6WCNpwPvbVksLywMGOoI&callback=myMap`;
+//   script.async = true;
+//   script.defer = true;
+//   document.body.appendChild(script);
+// };
 
 const About = () => {
   // useEffect(() => {
