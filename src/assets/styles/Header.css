@@ -1,134 +1,107 @@
-/* Header.css */
-header {
-    background: #f8f9fa;
-  }
-  
-  .top-bar {
-    background: #007bff;
-    color: white;
-    padding: 0.5rem 0;
-    text-align: center;
-  }
-  
-  .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 2rem;
-    background: white;
-  }
-  
-  .logo {
-    font-size: 1.5rem;
-    font-weight: bold;
-  }
-  
-  .navbar ul {
-    list-style: none;
-    display: flex;
-    gap: 1rem;
-  }
-  
-  .navbar ul li a {
-    text-decoration: none;
-    color: #000;
-  }
-  
-  .appointment-btn {
-    background: #ffcc00;
-    border: none;
-    padding: 0.5rem 1rem;
-    cursor: pointer;
-  }
-  /* Basic Styling */
+/* Basic Styling */
 body {
     font-family: Arial, sans-serif;
     margin: 0;
 }
 
 header {
-    background-color: #f0f0f0; /* Example color */
-    padding: 15px 0;
+    background-color: rgb(146, 233, 223); /* Header background color */
+    padding: 1px 0; /* Padding around the header */
 }
 
-.container {
+/* .container {
     max-width: 1200px;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
-}
+} */
 
 .logo {
     font-size: 24px;
     font-weight: bold;
     text-decoration: none;
-    color: #333; 
-}
-
-.main-nav ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex; 
-}
-
-.main-nav li {
-    margin-left: 20px;
-}
-
-/* Dropdown Button Styling */
-.dropdown-button {
-    background-color: #4CAF50; /* Example button color */
-    color: rgb(189, 14, 14);
-    padding: 10px 20px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: 16px;
-    cursor: pointer;
-    border: none;
-    border-radius: 5px;
-}
-
-/* Dropdown Menu Styling */
-.dropdown {
-    display: none; /* Hidden by default */
-    position: absolute;
-    background-color: #de0e0e;
-    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
-    z-index: 1;
-}
-
-.dropdown li {
-    padding: 10px 20px;
-    text-decoration: none;
-}
-
-.dropdown li a {
     color: #333;
-    text-decoration: none;
-    display: block; 
 }
 
-/* Hover Effect and Responsiveness */
-.dropdown-button:hover .dropdown {
-    display: block;
+/* Navigation Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: rgb(146, 233, 223);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link {
+    border: none; /* Remove borders */
+    outline: none; /* Remove outline */
+    background: none; /* Remove background */
+    color: #333; /* Text color */
+    padding: 0.5rem 1rem; /* Padding */
+    font-size: 1rem; /* Font size */
+    text-decoration: none; /* Remove underline */
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: #007bff; /* Color on hover/focus */
+    text-decoration: underline; /* Optional: underline on hover/focus */
+}
+
+/* Navbar Brand Styling */
+.navbar-brand {
+    background: none; /* Remove background */
+    border: none; /* Remove border */
+    color: #333; /* Text color */
+    font-size: 1.5rem; /* Font size */
+    padding: 0; /* Padding */
+    margin: 0; /* Margin */
+    cursor: pointer; /* Pointer cursor */
+    text-decoration: none; /* Remove underline */
+}
+
+.navbar-toggler {
+    border: none; /* Remove border */
+}
+
+.navbar-toggler-icon {
+    background: #333; /* Color of the toggler icon */
+}
+
+/* Header Top Styling */
+.header_top {
+    background: #007bff; /* Background color for top section */
+    color: white;
+    padding: 0.5rem 0;
+    text-align: center;
+}
+
+.contact_nav a {
+    color: white; /* Text color */
+    text-decoration: none; /* Remove underline */
+    margin-right: 1rem; /* Space between links */
+}
+
+.contact_nav a:hover {
+    text-decoration: underline; /* Optional: underline on hover */
 }
 
 /* Responsive Layout */
 @media (max-width: 768px) {
-    .main-nav ul {
-        flex-direction: column; /* Stack navigation vertically */
+    .navbar-nav {
+        flex-direction: column; /* Stack items vertically */
     }
 
-    .main-nav li {
-        margin-left: 0;
-        margin-bottom: 10px;
-    }
-
-    .dropdown {
-        position: relative; 
+    .navbar-nav .nav-item {
+        margin: 0; /* Remove margin for vertical layout */
     }
 }
-  

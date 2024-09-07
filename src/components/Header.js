@@ -1,5 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom'; // Import useNavigate for routing
+import '../assets/styles/Header.css';
 
 const Header = ({ title }) => {
   const navigate = useNavigate(); // React Router hook for navigation

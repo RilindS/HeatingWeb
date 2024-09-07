@@ -1,6 +1,6 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'font-awesome/css/font-awesome.min.css';
-import React, { useEffect } from 'react';
+import React from 'react';
 import Slider from 'react-slick';
 import 'slick-carousel/slick/slick-theme.css';
 import 'slick-carousel/slick/slick.css';
@@ -17,12 +17,12 @@ const loadGoogleMaps = () => {
 };
 
 const About = () => {
-  useEffect(() => {
-    loadGoogleMaps();
+  // useEffect(() => {
+  //   loadGoogleMaps();
 
-    // Update footer year dynamically
-    document.getElementById('displayDateYear').textContent = new Date().getFullYear();
-  }, []);
+  //   // Update footer year dynamically
+  //   document.getElementById('displayDateYear').textContent = new Date().getFullYear();
+  // }, []);
 
   const settings = {
     dots: true,
@@ -34,31 +34,7 @@ const About = () => {
 
   return (
     <div className="hero_area">
-      {/* header section starts */}
-      <header className="header_section">
-        
-       
-        <div className="header_bottom">
-          <div className="container-fluid">
-            <nav className="navbar navbar-expand-lg custom_nav-container">
-              <a className="navbar-brand" href="index.html">
-                <span>Simnica</span>
-              </a>
-              <button className="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span className=""> </span>
-              </button>
-              <div className="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul className="navbar-nav">
-                  
-                </ul>
-              </div>
-            </nav>
-          </div>
-        </div>
-      </header>
-      {/* end header section */}
-
-      {/* about section */}
+     
       <section className="about_section layout_padding">
         <div className="container">
           <div className="row">
