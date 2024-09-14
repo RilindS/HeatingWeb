@@ -12,6 +12,8 @@ const ContactUs = () => {
     message: '',
   });
 
+  const [emailStatus, setEmailStatus] = useState('');
+
   const handleChange = (e) => {
     const { name, value } = e.target;
     setFormData({
@@ -23,21 +25,20 @@ const ContactUs = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    // EmailJS configuration
+ 
     emailjs.send(
-      'your_service_id', // Replace with your EmailJS service ID
-      'your_template_id', // Replace with your EmailJS template ID
-      formData,
-      'your_user_id' // Replace with your EmailJS user ID
-    )
-    .then((result) => {
-      console.log('Message sent successfully!', result.text);
-      alert('Message sent successfully!');
-    })
-    .catch((error) => {
-      console.error('Error sending email:', error);
-      alert('Message sent successfully!');
-    });
+      'service_wouzi2x',        
+      'template_c2ndk4l',      
+      formData,                 
+      'Ruk3976HBPcOZ8R2k'           
+    ).then((result) => {
+        console.log('Email successfully sent!', result.status, result.text);
+        setEmailStatus('Email sent successfully!');
+        setFormData({ name: '', phone: '', email: '', message: '' }); 
+      }, (error) => {
+        console.log('Failed to send email.', error);
+        setEmailStatus('Failed to send email.');
+      });
   };
 
   return (
@@ -100,8 +101,8 @@ const ContactUs = () => {
                   <button type="submit" className="btn btn-primary">Send</button>
                 </div>
               </form>
+              {emailStatus && <p>{emailStatus}</p>}
             </div>
-          
           </div>
         </div>
       </section>
