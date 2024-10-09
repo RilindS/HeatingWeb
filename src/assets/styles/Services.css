@@ -11,7 +11,23 @@
     justify-content: space-around;
     margin-top: 2rem;
   }
-  
+ /* Services.css */
+
+/* Existing styles... */
+
+.img-box img {
+  width: 250px; /* Increase width */
+  height: 250px; /* Increase height */
+  object-fit: cover; /* Keep aspect ratio */
+}
+
+.modal-body img {
+  width: 100%; /* Make images responsive in modal */
+  height: auto; /* Maintain aspect ratio */
+  max-width: 600px; /* Limit max width for modal images */
+  margin: 0 auto; /* Center the image */
+}
+
   
   /* Add styles for service items */
   

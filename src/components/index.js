@@ -18,8 +18,9 @@ const IndexPage = () => {
     <>
       <section className="slider_section">
         <div className="container">
-          <div className="row">
-            <div className="col-md-6">
+          <div className="row align-items-center">
+            {/* Text column - Will be on the left on large screens */}
+            <div className="col-lg-6 col-md-12">
               <div className="detail-box">
                 <h1>
                   Ihr zuverlässiger <br />
@@ -29,14 +30,21 @@ const IndexPage = () => {
                 <p>
                   Ganz gleich, ob es sich um Neubauten, Renovierungen oder Wartungsarbeiten handelt - ich stehe Ihnen zur Verfügung! Ich offeriere Ihnen maßgeschneiderte Lösungen im Bereich Heizung und Sanitärtechnik.
                 </p>
-                <button onClick={() => handleNavigation('/contact')} className="btn btn-primary">kontaktieren Sie uns!</button>
+                <button onClick={() => handleNavigation('/contact')} className="btn btn-primary">
+                  Kontaktieren Sie uns!
+                </button>
               </div>
             </div>
-            {/* <div className="col-md-6">
-              <div className="img-box-section">
-                <img src="../../images/logoMain.jpg" alt="Logo" />
-              </div>
-            </div> */}
+            
+            {/* Image column - Will be on the right on large screens */}
+            <div className="col-lg-6 col-md-12 text-center">
+              <img 
+                src="../../images/logoMain.jpg" 
+                className="img-fluid" 
+                alt="Company Logo" 
+                style={{ maxWidth: '90%', marginTop: '5px',marginInlineStart:'50px' ,marginBottom:'69px'}} // Optional styling for responsiveness
+              />
+            </div>
           </div>
         </div>
       </section>
@@ -68,14 +76,11 @@ const IndexPage = () => {
               <div className="detail-box">
                 <h2>Über uns</h2>
                 <p>Bei Firma Simnica sind wir auf die Wartung und Reparatur von Heizungen und Sanitäranlagen spezialisiert. Unser Meister sorgt das ganze Jahr über mit zuverlässigem und effizientem Service für Ihren Komfort und Ihre Sicherheit.</p>
-                <button onClick={() => handleNavigation('/about')} className="btn btn-primary">Erfahren Sie mehr</button>
+                <button onClick={() => handleNavigation('/about')} className="btn btn-primary">
+                  Erfahren Sie mehr
+                </button>
               </div>
             </div>
-            {/* <div className="col-lg-7 col-md-6">
-              <div className="img-box">
-                <img src="../../images/about-img.jpg" alt="Über uns" />
-              </div>
-            </div> */}
           </div>
         </div>
       </section>
