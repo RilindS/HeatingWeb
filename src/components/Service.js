@@ -42,7 +42,7 @@ const Services = () => {
           <div className="row">
             <div className="col-sm-6 col-md-4 mx-auto">
               <div className="box" onClick={() => handleShowImages('heizung')}>
-                <div className="img-box">
+                <div className="img-box1">
                   <img src="images/heater.png" alt="Heizung" />
                 </div>
                 <div className="detail-box">
@@ -59,7 +59,7 @@ const Services = () => {
             </div>
             <div className="col-sm-6 col-md-4 mx-auto">
               <div className="box" onClick={() => handleShowImages('wasser')}>
-                <div className="img-box">
+                <div className="img-box1">
                   <img src="images/s3.png" alt="Wasser" />
                 </div>
                 <div className="detail-box">

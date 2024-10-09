@@ -21,6 +21,13 @@
   object-fit: fill; /* Keep aspect ratio */
 }
 
+.img-box1 img {
+  width: 230px; /* Increase width */
+  height: 230px; /* Increase height */
+  object-fit: cover; /* Keep aspect ratio */
+}
+
+
 .modal-body img {
   width: 100%; /* Make images responsive in modal */
   height: auto; /* Maintain aspect ratio */
