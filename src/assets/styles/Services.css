@@ -16,9 +16,9 @@
 /* Existing styles... */
 
 .img-box img {
-  width: 250px; /* Increase width */
-  height: 250px; /* Increase height */
-  object-fit: cover; /* Keep aspect ratio */
+  width: 200px; /* Increase width */
+  height: 20px; /* Increase height */
+  object-fit: fill; /* Keep aspect ratio */
 }
 
 .modal-body img {

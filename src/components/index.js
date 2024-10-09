@@ -42,7 +42,7 @@ const IndexPage = () => {
                 src="../../images/logoMain.jpg" 
                 className="img-fluid" 
                 alt="Company Logo" 
-                style={{ maxWidth: '90%', marginTop: '5px',marginInlineStart:'50px' ,marginBottom:'69px'}} // Optional styling for responsiveness
+                style={{ maxWidth: '90%', marginTop: '5px',marginInlineStart:'21px' ,marginBottom:'69px'}} // Optional styling for responsiveness
               />
             </div>
           </div>
