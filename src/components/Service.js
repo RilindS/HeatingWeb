@@ -1,8 +1,8 @@
-import 'bootstrap/dist/css/bootstrap.min.css'; // Import Bootstrap CSS
-import 'font-awesome/css/font-awesome.min.css'; // Import Font Awesome CSS
+import 'bootstrap/dist/css/bootstrap.min.css';
+import 'font-awesome/css/font-awesome.min.css';
 import React, { useState } from 'react';
-import { Button, Modal } from 'react-bootstrap'; // Import Bootstrap Modal
-import '../assets/styles/Services.css'; // Your CSS file
+import { Button, Modal } from 'react-bootstrap';
+import '../assets/styles/Services.css';
 
 const Services = () => {
   const [showModal, setShowModal] = useState(false);
@@ -26,7 +26,12 @@ const Services = () => {
       '../../images/sanitaer1.jpg',
       '../../images/sanitaer2.jpg',
       '../../images/sanitaer3.jpg'
-    ]
+    ],
+    wartung: [
+      '../../images/image.png',
+      '../../images/heizungImage1.jpg',
+      '../../images/heizungImage3.jpg'
+    ],
   };
 
   return (
@@ -75,14 +80,31 @@ const Services = () => {
                 </div>
               </div>
             </div>
+            <div className="col-sm-6 col-md-4 mx-auto">
+              <div className="box" onClick={() => handleShowImages('wartung')}>
+                <div className="img-box1">
+                  <img src="images/s1.png" alt="Wartung" />
+                </div>
+                <div className="detail-box">
+                  <h5>Wartung</h5>
+                  <p>
+                    Unser Wartungsservice stellt sicher, dass alle Systeme
+                    regelmäßig überprüft und gewartet werden, um die
+                    Zuverlässigkeit und Langlebigkeit zu gewährleisten. Durch
+                    präventive Wartungsmaßnahmen können potenzielle Probleme
+                    frühzeitig erkannt und größere Reparaturen vermieden werden.
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* Modal to display images */}
-      <Modal show={showModal} onHide={handleClose} size="lg">
+      <Modal show={showModal} onHide={handleClose} className="custom-modal" centered>
         <Modal.Header closeButton>
-          <Modal.Title>Bilder für {selectedService === 'heizung' ? 'Heizung' : 'Wasser'}</Modal.Title>
+          <Modal.Title>Bilder für {selectedService === 'heizung' ? 'Heizung' : selectedService === 'wasser' ? 'Wasser' : 'Wartung'}</Modal.Title>
         </Modal.Header>
         <Modal.Body>
           <div className="row">

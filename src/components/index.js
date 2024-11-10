@@ -1,83 +1,113 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'font-awesome/css/font-awesome.min.css';
 import React from 'react';
-import { useNavigate } from 'react-router-dom'; // Import useNavigate for routing
+import { useNavigate } from 'react-router-dom';
 import "slick-carousel/slick/slick-theme.css";
 import "slick-carousel/slick/slick.css";
 import '../assets/styles/responsive.css';
 import '../assets/styles/style.css';
 
 const IndexPage = () => {
-  const navigate = useNavigate(); // React Router hook for navigation
+  const navigate = useNavigate();
 
   const handleNavigation = (path) => {
-    navigate(path); // Navigate to the specified path
+    navigate(path);
   };
 
   return (
     <>
-      <section className="slider_section">
-        <div className="container">
+      <section className="slider_section" style={{ backgroundImage: 'url(../../images/hero-bg.jpg)', backgroundSize: 'cover', backgroundPosition: 'center', padding: '60px 0' }}>
+        <div className="container text-white">
           <div className="row align-items-center">
-            {/* Text column - Will be on the left on large screens */}
             <div className="col-lg-6 col-md-12">
               <div className="detail-box">
-                <h1>
-                  Ihr zuverlässiger <br />
-                  Partner für Heizung <br />
-                  und Sanitär!
-                </h1>
-                <p>
-                  Ganz gleich, ob es sich um Neubauten, Renovierungen oder Wartungsarbeiten handelt - ich stehe Ihnen zur Verfügung! Ich offeriere Ihnen maßgeschneiderte Lösungen im Bereich Heizung und Sanitärtechnik.
-                </p>
-                <button onClick={() => handleNavigation('/contact')} className="btn btn-primary">
-                  Kontaktieren Sie uns!
+                <h1 className="display-4">Ihr zuverlässiger Partner für Heizung und Sanitär!</h1>
+                <p>Ob Neubauten, Renovierungen oder Wartungsarbeiten - maßgeschneiderte Lösungen im Bereich Heizung und Sanitärtechnik.</p>
+                <button onClick={() => handleNavigation('/contact')} className="btn btn-warning btn-lg mt-3">
+                  <i className="fa fa-phone"></i> Kontaktieren Sie uns!
                 </button>
               </div>
             </div>
-            
-            {/* Image column - Will be on the right on large screens */}
             <div className="col-lg-6 col-md-12 text-center">
-              <img 
-                src="../../images/logoMain.jpg" 
-                className="img-fluid" 
-                alt="Company Logo" 
-                style={{ maxWidth: '90%', marginTop: '5px',marginInlineStart:'21px' ,marginBottom:'69px'}} // Optional styling for responsiveness
-              />
+              <img src="../../images/logoMain.jpg" className="img-fluid" alt="Company Logo" style={{ maxWidth: '80%', marginTop: '20px' }} />
             </div>
           </div>
         </div>
       </section>
 
-      <section className="feature_section">
-        <div className="container">
-          <div className="feature_container">
-            <div className="box" onClick={() => handleNavigation('/services')} style={{ cursor: 'pointer' }}>
-              <div className="img-box">
-                <img src="../../images/heater.png" alt="Heizung" />
-              </div>
-              <h5 className="name">HEIZUNG</h5>
-            </div>
-
-            <div className="box" onClick={() => handleNavigation('/services')} style={{ cursor: 'pointer' }}>
-              <div className="img-box">
-                <img src='../../images/s3.png' alt='Sanitär' />
-              </div>
-              <h5 className="name">Sanitär</h5>
-            </div>
-          </div>
+      <section className="services_section py-5" style={{ backgroundColor: '#f0f2f5' }}> {/* Light gray background for the section */}
+  <div className="container text-center">
+    <h2 className="mb-4">Unsere Dienstleistungen</h2>
+    <div className="row">
+      <div className="col-md-4">
+        <div 
+          className="service-card p-4 shadow" 
+          onClick={() => handleNavigation('/services')} 
+          style={{ 
+            cursor: 'pointer', 
+            backgroundColor: '#f7f9fc', // Light background color for the card
+            transition: 'transform 0.3s, background-color 0.3s' 
+          }}
+          onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#ff9800'} // Hover color matching button color
+          onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#f7f9fc'}
+        >
+          <img src="../../images/heater.png" alt="Heizung" className="mb-3" style={{ width: '50px' }} />
+          <h5>HEIZUNG</h5>
+          <p>Professionelle Heizsystemlösungen für Neubauten und Wartung.</p>
         </div>
-      </section>
+      </div>
+      
+      <div className="col-md-4">
+        <div 
+          className="service-card p-4 shadow" 
+          onClick={() => handleNavigation('/services')} 
+          style={{ 
+            cursor: 'pointer', 
+            backgroundColor: '#f7f9fc', // Light background color for the card
+            transition: 'transform 0.3s, background-color 0.3s' 
+          }}
+          onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#ff9800'} // Hover color matching button color
+          onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#f7f9fc'}
+        >
+          <img src='../../images/s3.png' alt='Sanitär' className="mb-3" style={{ width: '50px' }} />
+          <h5>Sanitär</h5>
+          <p>Effiziente Sanitärlösungen für komfortables Wohnen.</p>
+        </div>
+      </div>
+      
+      <div className="col-md-4">
+        <div 
+          className="service-card p-4 shadow" 
+          onClick={() => handleNavigation('/services')} 
+          style={{ 
+            cursor: 'pointer', 
+            backgroundColor: '#f7f9fc', // Light background color for the card
+            transition: 'transform 0.3s, background-color 0.3s' 
+          }}
+          onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#ff9800'} // Hover color matching button color
+          onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#f7f9fc'}
+        >
+          <img src="../../images/s1.png" alt="Wartung" className="mb-3" style={{ width: '54px' }} />
+          <h5>Wartung</h5>
+          <p>Zuverlässige Wartung für eine lange Lebensdauer Ihrer Systeme.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-      <section className="about_section layout_padding-bottom">
+
+
+
+      <section className="about_section layout_padding-bottom py-5">
         <div className="container">
           <div className="row">
             <div className="col-lg-5 col-md-6">
               <div className="detail-box">
                 <h2>Über uns</h2>
-                <p>Bei Firma Simnica sind wir auf die Wartung und Reparatur von Heizungen und Sanitäranlagen spezialisiert. Unser Meister sorgt das ganze Jahr über mit zuverlässigem und effizientem Service für Ihren Komfort und Ihre Sicherheit.</p>
+                <p>Firma Simnica ist Ihr Experte für die Wartung und Reparatur von Heizungs- und Sanitäranlagen.</p>
                 <button onClick={() => handleNavigation('/about')} className="btn btn-primary">
-                  Erfahren Sie mehr
+                  <i className="fa fa-info-circle"></i> Erfahren Sie mehr
                 </button>
               </div>
             </div>
@@ -85,26 +115,6 @@ const IndexPage = () => {
         </div>
       </section>
 
-      <section className="professional_section layout_padding">
-        <div className="container">
-          <div className="row">
-            <div className="col-md-6">
-              <div className="img-box">
-                <img src="../../images/professional-img.png" alt="Professionell" />
-              </div>
-            </div>
-            <div className="col-md-6">
-              <div className="detail-box">
-                <h2>
-                  WIR BIETEN PROFESSIONELLE <br />
-                  HAUSDIENSTLEISTUNGEN 
-                </h2>
-                <p>Ich bin auf professionelle Hausdienste spezialisiert, die die Wartung von Heizungen,  und Wassersystemen umfassen. Ich sorge dafür, dass Ihre Systeme effizient und zuverlässig laufen. Ich bin bestrebt, erstklassigen Service zu bieten und sicherzustellen, dass Ihr Zuhause das ganze Jahr über komfortabel bleibt. Vertrauen Sie mir all Ihre Wartungsbedürfnisse an.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
     </>
   );
 };
