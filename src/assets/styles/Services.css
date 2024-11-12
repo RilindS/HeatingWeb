@@ -35,5 +35,21 @@
   margin: 0 auto; /* Center the image */
 }
 
+.custom-modal .modal-dialog {
+  max-width: 90%; /* Increase the width */
+  width: 90%; /* Set to 90% of viewport width */
+}
+
+.custom-modal .modal-body {
+  max-height: 80vh; /* Set max height to 80% of viewport height */
+  overflow-y: auto; /* Allow scrolling if content overflows */
+}
+
+.custom-modal .img-fluid {
+  margin-bottom: 15px;
+  padding: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add a shadow around images */
+}
+
   
   /* Add styles for service items */
