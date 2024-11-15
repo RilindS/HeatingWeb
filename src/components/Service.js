@@ -18,18 +18,18 @@ const Services = () => {
   // Data for images related to each service
   const serviceImages = {
     heizung: [
-      '../../images/image.png',
-      '../../images/heizungImage1.jpg',
-      '../../images/heizungImage3.jpg'
+      '../../images/Heating1.jpg',
+      '../../images/Heating3.jpg',
+      '../../images/Heating2.jpg'
     ],
     wasser: [
-      '../../images/sanitaer1.jpg',
-      '../../images/sanitaer2.jpg',
-      '../../images/sanitaer3.jpg'
+      '../../images/Waster1.jpg',
+      '../../images/Wasser2.jpg',
+      '../../images/Wasser1.jpg'
     ],
-    wartung: [
-      '../../images/image.png',
+    wartung: [ 
       '../../images/heizungImage1.jpg',
+      '../../images/Heating2.jpg',
       '../../images/heizungImage3.jpg'
     ],
   };
@@ -104,7 +104,7 @@ const Services = () => {
       {/* Modal to display images */}
       <Modal show={showModal} onHide={handleClose} className="custom-modal" centered>
         <Modal.Header closeButton>
-          <Modal.Title>Bilder für {selectedService === 'heizung' ? 'Heizung' : selectedService === 'wasser' ? 'Wasser' : 'Wartung'}</Modal.Title>
+          <Modal.Title className="modal-title-center">Bilder für {selectedService === 'heizung' ? 'Heizung' : selectedService === 'wasser' ? 'Wasser' : 'Wartung'}</Modal.Title>
         </Modal.Header>
         <Modal.Body>
           <div className="row">

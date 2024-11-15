@@ -29,7 +29,7 @@ const IndexPage = () => {
               </div>
             </div>
             <div className="col-lg-6 col-md-12 text-center">
-              <img src="../../images/logoMain.jpg" className="img-fluid" alt="Company Logo" style={{ maxWidth: '80%', marginTop: '20px' }} />
+              <img src="../../images/logoMain.jpg" className="img-fluid" alt="Company Logo" style={{ maxWidth: '100%', marginTop: '20px' }} />
             </div>
           </div>
         </div>

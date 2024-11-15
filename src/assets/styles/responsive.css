@@ -1,4 +1,8 @@
 /* responsive.css */
+
+body {
+  overflow-x: hidden;
+}
 @media (max-width: 1300px) {}
 
 @media (max-width: 1120px) {}
