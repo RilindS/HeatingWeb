@@ -4,10 +4,6 @@ body {
   color: #040000;
   
 }
-body {
-  overflow-x: hidden;
-}
-
 /* //img */
 .img-fluid{
   border-radius: 10px;
@@ -321,7 +317,7 @@ a:focus {
 }
 
 .slider_section .detail-box {
-  width: 120%;
+  width: 100%;
   padding-right: 230px;
   padding-bottom: 90px;
   text-align: left;
