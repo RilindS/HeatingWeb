@@ -4,6 +4,16 @@ body {
   color: #040000;
   
 }
+.detail-box p {
+  word-break: break-word; /* Allow long words to break */
+  hyphens: auto; /* Enable automatic hyphenation */
+  
+
+ 
+
+}
+
+
 /* //img */
 .img-fluid{
   border-radius: 10px;
