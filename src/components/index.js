@@ -18,8 +18,8 @@ const IndexPage = () => {
           <div className="row align-items-center">
             <div className="col-lg-6 col-md-12">
               <div className="detail-box">
-                <h1 className="display-4">Ihr zuverlässiger Partner für Heizung und Sanitär!</h1>
-                <p>Ob Neubauten, Renovierungen oder Wartungsarbeiten - maßgeschneiderte Lösungen im Bereich Heizung und Sanitärtechnik.</p>
+                <h1 className="display-4">Zuverlässiger Partner für Heizungs-. Sanitär- und Klimatechnik </h1>
+                <p>Ob Neubauten, Renovierungen oder Wartungsarbeiten - maßgeschneiderte Lösungen im Bereich Heizungs-. Sanitär- und Klimatechnik.</p>
                 <button onClick={() => handleNavigation('/contact')} className="btn btn-danger btn-lg mt-3">
                   <i className="fa fa-phone"></i> Kontaktieren Sie uns!
                 </button>
@@ -27,13 +27,13 @@ const IndexPage = () => {
               </div>
             </div>
             <div className="col-lg-6 col-md-12 text-center">
-              <img src="../../images/logoMain.jpg" className="img-fluid" alt="Company Logo" style={{ maxWidth: '100%', marginTop: '20px' }} />
+              <img src="../../images/logoMain.jpg" className="img-fluid" alt="Company Logo" style={{ maxWidth: '110%', marginTop: '2px',marginBottom:'100px' }} />
             </div>
           </div>
         </div>
       </section>
 
-      <section className="services_section py-5" style={{ backgroundColor: '#f0f2f5' }}> {/* Light gray background for the section */}
+      <section className="services_section py-5" style={{ backgroundColor: '#f0f2f5' }}>
   <div className="container text-center">
     <h2 className="mb-4">Unsere Dienstleistungen</h2>
     <div className="row">
@@ -43,10 +43,10 @@ const IndexPage = () => {
           onClick={() => handleNavigation('/services')} 
           style={{ 
             cursor: 'pointer', 
-            backgroundColor: '#f7f9fc', // Light background color for the card
+            backgroundColor: '#f7f9fc', 
             transition: 'transform 0.3s, background-color 0.3s' 
           }}
-          onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#ff9800'} // Hover color matching button color
+          onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#f44336'} // Red for HEIZUNG
           onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#f7f9fc'}
         >
           <img src="../../images/heater.png" alt="Heizung" className="mb-3" style={{ width: '50px' }} />
@@ -61,10 +61,10 @@ const IndexPage = () => {
           onClick={() => handleNavigation('/services')} 
           style={{ 
             cursor: 'pointer', 
-            backgroundColor: '#f7f9fc', // Light background color for the card
+            backgroundColor: '#f7f9fc', 
             transition: 'transform 0.3s, background-color 0.3s' 
           }}
-          onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#ff9800'} // Hover color matching button color
+          onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#2196F3'} // Blue for Sanitär
           onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#f7f9fc'}
         >
           <img src='../../images/s3.png' alt='Sanitär' className="mb-3" style={{ width: '50px' }} />
@@ -79,10 +79,10 @@ const IndexPage = () => {
           onClick={() => handleNavigation('/services')} 
           style={{ 
             cursor: 'pointer', 
-            backgroundColor: '#f7f9fc', // Light background color for the card
+            backgroundColor: '#f7f9fc', 
             transition: 'transform 0.3s, background-color 0.3s' 
           }}
-          onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#ff9800'} // Hover color matching button color
+          onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#ff9800'} // Keep same color for Wartung
           onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#f7f9fc'}
         >
           <img src="../../images/s1.png" alt="Wartung" className="mb-3" style={{ width: '54px' }} />
@@ -93,6 +93,7 @@ const IndexPage = () => {
     </div>
   </div>
 </section>
+
 
 
 

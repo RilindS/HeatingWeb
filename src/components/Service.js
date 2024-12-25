@@ -28,8 +28,8 @@ const Services = () => {
       '../../images/Wasser1.jpg'
     ],
     wartung: [ 
-      '../../images/heizungImage1.jpg',
-      '../../images/Heating2.jpg',
+      '../../images/Nxemja1.jpg',
+      '../../images/Nxemja2.jpg',
       '../../images/heizungImage3.jpg'
     ],
   };
