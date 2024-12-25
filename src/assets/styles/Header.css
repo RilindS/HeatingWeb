@@ -74,8 +74,39 @@ header {
 }
 
 .navbar-toggler-icon {
-    background: #333; /* Color of the toggler icon */
+    background: transparent;
+    border: none;
+    position: relative;
+    display: inline-block;
+    width: 30px;
+    height: 25px;
 }
+
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after,
+.navbar-toggler-icon div {
+    content: '';
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 4px;
+    background-color: #333; /* Set color */
+    transition: all 0.3s ease;
+}
+
+.navbar-toggler-icon::before {
+    top: 0;
+}
+
+.navbar-toggler-icon div {
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.navbar-toggler-icon::after {
+    bottom: 0;
+}
+
 
 /* Header Top Styling */
 .header_top {
@@ -95,6 +126,42 @@ header {
     text-decoration: underline; /* Optional: underline on hover */
 }
 
+.hero_area {
+  position: relative;
+  background-color: #d1e3ff;
+}
+
+.header_section .container-fluid {
+  padding-right: 25px;
+  padding-left: 25px;
+}
+
+.header_section .header_top {
+  padding: 15px 0;
+  background-color: #000000;
+}
+
+.header_section .header_top .contact_nav {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.header_section .header_top .contact_nav a {
+  color: #ffffff;
+}
+
+.header_section .header_top .contact_nav a i {
+  color: #ff8a1d;
+}
+
+.header_section .header_bottom {
+  padding: 10px 0;
+}
+
 /* Responsive Layout */
 @media (max-width: 768px) {
     .navbar-nav {
@@ -105,3 +172,4 @@ header {
         margin: 0; /* Remove margin for vertical layout */
     }
 }
+

@@ -2,9 +2,6 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import 'font-awesome/css/font-awesome.min.css';
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-// import "slick-carousel/slick/slick-theme.css";
-// import "slick-carousel/slick/slick.css";
-// import '../assets/styles/responsive.css';
 import '../assets/styles/style.css';
 
 const IndexPage = () => {
@@ -23,9 +20,10 @@ const IndexPage = () => {
               <div className="detail-box">
                 <h1 className="display-4">Ihr zuverlässiger Partner für Heizung und Sanitär!</h1>
                 <p>Ob Neubauten, Renovierungen oder Wartungsarbeiten - maßgeschneiderte Lösungen im Bereich Heizung und Sanitärtechnik.</p>
-                <button onClick={() => handleNavigation('/contact')} className="btn btn-warning btn-lg mt-3">
+                <button onClick={() => handleNavigation('/contact')} className="btn btn-danger btn-lg mt-3">
                   <i className="fa fa-phone"></i> Kontaktieren Sie uns!
                 </button>
+
               </div>
             </div>
             <div className="col-lg-6 col-md-12 text-center">

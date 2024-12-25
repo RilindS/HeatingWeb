@@ -16,14 +16,27 @@
     border-radius: 5px;
     width: 30%;
   }
-/* Static image styling */
-.static-image {
+
+  .static-image {
   margin-top: 150px;
   width: 100%;
-  height: auto; /* Maintain aspect ratio */
+  height: auto; 
   border-radius: 8px;
 }
+.detail-box h2 {
+  font-size: 121rem; 
+  font-weight: bold; 
+  color: #333; 
+  margin-bottom: 1.5rem; 
+}
 
+/* For responsiveness: Ensure it still looks good on smaller screens */
+@media (max-width: 768px) {
+  .detail-box h2 {
+    font-size: 2rem; 
+    margin-bottom: 1rem; 
+  }
+}
 /* Adjust layout for larger screens */
 @media (min-width: 992px) {
   .about_section .row {
@@ -35,13 +48,13 @@
 /* Ensure the image and text stack on smaller screens */
 @media (max-width: 991px) {
   .detail-box {
-    margin-right: 0; /* Remove right margin for stacked layout */
-    margin-bottom: 1.5rem; /* Add spacing below the text */
+    margin-right: 0; 
+    margin-bottom: 1.5rem; 
   }
 
   .static-image {
-    margin-left: 0; /* Remove left margin for stacked layout */
-    margin-top: 1rem; /* Add spacing above the image */
+    margin-left: 0; 
+    margin-top: 1rem;
   }
 }
 

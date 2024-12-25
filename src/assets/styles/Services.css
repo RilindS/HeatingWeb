@@ -16,39 +16,39 @@
 /* Existing styles... */
 
 .img-box img {
-  width: 200px; /* Increase width */
-  height: 20px; /* Increase height */
-  object-fit: fill; /* Keep aspect ratio */
+  width: 200px; 
+  height: 20px; 
+  object-fit: fill; 
 }
 
 .img-box1 img {
-  width: 230px; /* Increase width */
-  height: 230px; /* Increase height */
-  object-fit: cover; /* Keep aspect ratio */
+  width: 230px; 
+  height: 230px; 
+  object-fit: cover; 
 }
 
 
 .modal-body img {
-  width: 100%; /* Make images responsive in modal */
-  height: auto; /* Maintain aspect ratio */
-  max-width: 600px; /* Limit max width for modal images */
-  margin: 0 auto; /* Center the image */
+  width: 100%; 
+  height: auto;
+  max-width: 600px; 
+  margin: 0 auto; 
 }
 
 .custom-modal .modal-dialog {
-  max-width: 90%; /* Increase the width */
-  width: 90%; /* Set to 90% of viewport width */
+  max-width: 90%;
+  width: 90%; 
 }
 
 .custom-modal .modal-body {
-  max-height: 80vh; /* Set max height to 80% of viewport height */
-  overflow-y: auto; /* Allow scrolling if content overflows */
+  max-height: 80vh;
+  overflow-y: auto;
 }
 
 .custom-modal .img-fluid {
   margin-top: 15px;
   padding: 5px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add a shadow around images */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 .modal-title-center {
@@ -57,6 +57,3 @@
   text-transform: uppercase;
 }
 
-
-  
-  /* Add styles for service items */
