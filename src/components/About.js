@@ -3,8 +3,7 @@ import 'font-awesome/css/font-awesome.min.css';
 import React from 'react';
 import 'slick-carousel/slick/slick-theme.css';
 import 'slick-carousel/slick/slick.css';
-import '../assets/styles/responsive.css';
-import '../assets/styles/style.css';
+import '../assets/styles/About.css';
 
 const About = () => {
   return (

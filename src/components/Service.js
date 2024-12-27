@@ -30,7 +30,7 @@ const Services = () => {
     wartung: [ 
       '../../images/Nxemja1.jpg',
       '../../images/Nxemja2.jpg',
-      '../../images/heizungImage3.jpg'
+      // '../../images/heizungImage3.jpg'
     ],
   };
 
