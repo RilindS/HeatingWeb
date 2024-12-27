@@ -4,11 +4,14 @@ import React from 'react';
 import { Route, BrowserRouter as Router, Routes } from 'react-router-dom';
 import './App.css';
 import About from './components/About';
+import Contact from './components/contactUs';
 import Footer from './components/Footer';
 import Header from './components/Header';
-import Services from './components/Service';
-import Contact from './components/contactUs';
+import Heizung from './components/Heizung';
 import Index from './components/index';
+import Sanitar from './components/Sanitar';
+import Services from './components/Service';
+import Wartung from './components/Wartung';
 
 
 
@@ -26,6 +29,12 @@ function App() {
           <Route path="/footer" element={<Footer />} />
           <Route path="/index" element={<Index />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/heizung" element={<Heizung />} />
+          <Route path="/sanitar" element={<Sanitar />} />
+          <Route path="/wartung" element={<Wartung />} />
+
+
+
 
 
 

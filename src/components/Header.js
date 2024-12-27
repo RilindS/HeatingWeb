@@ -14,7 +14,7 @@ const   Header = ({ title }) => {
       <div className="header_top">
         <div className="container-fluid">
           <div className="contact_nav">
-            <a href="tel:+" aria-label="Call us">
+            <a href="/index" aria-label="Call us">
               <span>FIRMA SIMNICA</span>
             </a>
             <a href="mailto:simnica-shk@web.de" aria-label="Email us">

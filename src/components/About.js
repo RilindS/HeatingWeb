@@ -9,38 +9,36 @@ import '../assets/styles/style.css';
 const About = () => {
   return (
     <div className="hero_area">
-  <section className="about_section layout_padding">
-    <div className="container">
-      <div className="row align-items-center flex-column">
-        {/* Image column - Will be above text on all screens */}
-        <div className="col-12 mb-4">
-          <img 
-            src="../../images/logoMain.jpg" 
-            className="img-fluid static-image" 
-            alt="Company Logo"
-          />
-        </div>
-        
-        {/* Text column - Will be below the image */}
-        <div className="col-lg-8 col-md-12">
-          <div className="detail-box text-center">
-            <h2>Über uns</h2>
-            <p>
-              Willkommen bei Firma SIMNICA - Ihrem zuverlässigen Partner für effiziente Heizlösungen! 
-              Bei mir finden Sie die passende Lösung für Ihr Heizsystem. Firma Simnica besteht aus hochqualifizierten 
-              Fachleuten, die sich leidenschaftlich für ihre Arbeit engagieren. Ich lege großen Wert auf individuelle Beratung 
-              und maßgeschneiderte Lösungen, die genau auf Ihre Bedürfnisse abgestimmt sind.
-              <br /><br />
-              Kontaktieren Sie mich gerne für ein unverbindliches Beratungsgespräch. Ich freue mich darauf, Ihnen mit Rat und Tat 
-              zur Seite zu stehen!
-            </p>
+      <section className="about_section layout_padding">
+        <div className="container">
+          <div className="row align-items-center flex-column">
+            {/* Text column - Will be above the image */}
+            <div className="col-lg-8 col-md-12">
+              <div className="detail-box text-center">
+                <h2>Über uns</h2>
+                <p>
+                  Willkommen bei Firma SIMNICA - Ihrem zuverlässigen Partner für effiziente Heizlösungen! 
+                  Bei mir finden Sie die passende Lösung für Ihr Heizsystem. Firma Simnica besteht aus hochqualifizierten 
+                  Fachleuten, die sich leidenschaftlich für ihre Arbeit engagieren. Ich lege großen Wert auf individuelle Beratung 
+                  und maßgeschneiderte Lösungen, die genau auf Ihre Bedürfnisse abgestimmt sind.
+                  <br /><br />
+                  Kontaktieren Sie mich gerne für ein unverbindliches Beratungsgespräch. Ich freue mich darauf, Ihnen mit Rat und Tat 
+                  zur Seite zu stehen!
+                </p>
+              </div>
+            </div>
+            {/* Image column - Will be below the text */}
+            <div className="col-12 mb-4">
+              <img 
+                src="../../images/logoMain.jpg" 
+                className="img-fluid static-image" 
+                alt="Company Logo"
+              />
+            </div>
           </div>
         </div>
-      </div>
+      </section>
     </div>
-  </section>
-</div>
-
   );
 };
 

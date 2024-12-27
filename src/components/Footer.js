@@ -1,7 +1,5 @@
 import React from 'react';
 import '../assets/styles/Footer.css';
-//import '../assets/styles/style.css';
-
 
 const Footer = () => {
   return (

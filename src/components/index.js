@@ -27,7 +27,7 @@ const IndexPage = () => {
               </div>
             </div>
             <div className="col-lg-6 col-md-12 text-center">
-              <img src="../../images/logoMain.jpg" className="img-fluid" alt="Company Logo" style={{ maxWidth: '110%', marginTop: '2px',marginBottom:'100px' }} />
+              <img src="../../images/logoMain.jpg" className="img-fluid" alt="Company Logo" style={{ maxWidth: '100%', marginTop: '20px' }} />
             </div>
           </div>
         </div>
@@ -40,7 +40,7 @@ const IndexPage = () => {
       <div className="col-md-4">
         <div 
           className="service-card p-4 shadow" 
-          onClick={() => handleNavigation('/services')} 
+          onClick={() => handleNavigation('/heizung')} 
           style={{ 
             cursor: 'pointer', 
             backgroundColor: '#f7f9fc', 
@@ -58,7 +58,7 @@ const IndexPage = () => {
       <div className="col-md-4">
         <div 
           className="service-card p-4 shadow" 
-          onClick={() => handleNavigation('/services')} 
+          onClick={() => handleNavigation('/sanitar')} 
           style={{ 
             cursor: 'pointer', 
             backgroundColor: '#f7f9fc', 
@@ -76,7 +76,7 @@ const IndexPage = () => {
       <div className="col-md-4">
         <div 
           className="service-card p-4 shadow" 
-          onClick={() => handleNavigation('/services')} 
+          onClick={() => handleNavigation('/wartung')}  
           style={{ 
             cursor: 'pointer', 
             backgroundColor: '#f7f9fc', 
@@ -98,21 +98,23 @@ const IndexPage = () => {
 
 
 
-      <section className="about_section layout_padding-bottom py-5">
-        <div className="container">
-          <div className="row">
-            <div className="col-lg-5 col-md-6">
-              <div className="detail-box">
-                <h2>Über uns</h2>
-                <p>Firma Simnica ist Ihr Experte für die Wartung und Reparatur von Heizungs- und Sanitäranlagen.</p>
-                <button onClick={() => handleNavigation('/about')} className="btn btn-primary">
-                  <i className="fa fa-info-circle"></i> Erfahren Sie mehr
-                </button>
-              </div>
-            </div>
-          </div>
+<section className="about_section layout_padding-bottom py-5">
+  <div className="container d-flex justify-content-center">
+    <div className="row justify-content-center">
+      <div className="col-lg-5 col-md-6">
+        <div className="detail-box text-center">
+          <h2>Über uns</h2>
+          <p>Firma Simnica ist Ihr Experte für die Wartung und Reparatur von Heizungs- und Sanitäranlagen.</p>
+          <button onClick={() => handleNavigation('/about')} className="btn btn-primary">
+            <i className="fa fa-info-circle"></i> Erfahren Sie mehr
+          </button>
         </div>
-      </section>
+      </div>
+    </div>
+  </div>
+</section>
+
+
 
     </>
   );

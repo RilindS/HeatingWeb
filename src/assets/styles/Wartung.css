@@ -1,0 +1,41 @@
+/* Heizung.css */
+
+.wartung-container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+.image-gallery {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.responsive-image {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Media query for larger screens (desktop/laptop) */
+@media (min-width: 768px) {
+    .image-gallery {
+        justify-content: space-evenly;
+    }
+}
+
+/* Media query for smaller screens (mobile) */
+@media (max-width: 767px) {
+    .image-gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+}

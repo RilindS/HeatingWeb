@@ -1,33 +1,44 @@
 /* About.css */
 .about {
-    padding: 2rem 1rem;
-    text-align: center;
-  }
-  
-  .about-content {
-    display: flex;
-    justify-content: space-around;
-    margin-top: 2rem;
-  }
-  
-  .service {
-    background: #f8f9fa;
-    padding: 1rem;
-    border-radius: 5px;
-    width: 30%;
-  }
-
-  .static-image {
-  margin-top: 150px;
-  width: 100%;
-  height: auto; 
-  border-radius: 8px;
+  padding: 2rem 1rem;
+  text-align: center;
 }
+
+.about-content {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2rem;
+}
+
+.service {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 5px;
+  width: 30%;
+}
+
+.static-image {
+  width: 10%; /* Adjust this value to make the logo smaller */
+  height: auto;
+  border-radius: 8px;
+  margin-top: 20px; /* Add space between image and text */
+}
+
+/* Adjusting space between header and 'Über uns' section */
+.hero_area {
+  margin-top: 50px; /* Add space between header and text section */
+}
+
+/* Optional: Add some padding to the section itself */
+.about_section {
+  padding-top: 50px; /* Add space at the top of the section */
+}
+
 .detail-box h2 {
-  font-size: 121rem; 
+  font-size: 3rem; 
   font-weight: bold; 
   color: #333; 
-  margin-bottom: 1.5rem; 
+  margin-bottom: 2rem; /* More space below the header */
 }
 
 /* For responsiveness: Ensure it still looks good on smaller screens */
@@ -36,12 +47,26 @@
     font-size: 2rem; 
     margin-bottom: 1rem; 
   }
+
+  /* Adjust space between header and section for smaller screens */
+  .hero_area {
+    margin-top: 20px;
+  }
+
+  .about_section {
+    padding-top: 20px;
+  }
+
+  .static-image {
+    width: 30%; /* Increase logo size for smaller screens */
+  }
 }
+
 /* Adjust layout for larger screens */
 @media (min-width: 992px) {
   .about_section .row {
-      display: flex;
-      align-items: center;
+    display: flex;
+    align-items: center;
   }
 }
 
@@ -57,5 +82,3 @@
     margin-top: 1rem;
   }
 }
-
-
