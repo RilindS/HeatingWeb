@@ -5,7 +5,7 @@ body {
 }
 
 header {
-    background-color: rgb(168, 38, 21); /* Header background color */
+    background-color: rgb(18, 4, 142); /* Header background color */
     padding: 1px 0; /* Padding around the header */
 }
 
@@ -30,7 +30,7 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 1rem 2rem;
-    background: rgb(245, 5, 5);
+    background: rgb(75, 4, 175);
 }
 
 .navbar ul {

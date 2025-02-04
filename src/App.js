@@ -32,13 +32,6 @@ function App() {
           <Route path="/heizung" element={<Heizung />} />
           <Route path="/sanitar" element={<Sanitar />} />
           <Route path="/wartung" element={<Wartung />} />
-
-
-
-
-
-
-          {/* You can add more routes here */}
         </Routes>
         <Footer />
       </div>

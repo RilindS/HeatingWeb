@@ -16,19 +16,22 @@ const IndexPage = () => {
       <section className="slider_section" style={{ backgroundImage: 'url(../../images/hero-bg.jpg)', backgroundSize: 'cover', backgroundPosition: 'center', padding: '60px 0' }}>
         <div className="container text-white">
           <div className="row align-items-center">
+          <div className="col-lg-6 col-md-12 text-center">
+              <img src="../../images/logoMain.jpg" className="img-fluid" alt="Company Logo" style={{ maxWidth: '100%', marginTop: '0px' }} />
+            </div>
             <div className="col-lg-6 col-md-12">
               <div className="detail-box">
                 <h1 className="display-4">Zuverlässiger Partner für Heizungs-. Sanitär- und Klimatechnik </h1>
                 <p>Ob Neubauten, Renovierungen oder Wartungsarbeiten - maßgeschneiderte Lösungen im Bereich Heizungs-. Sanitär- und Klimatechnik.</p>
                 <button onClick={() => handleNavigation('/contact')} className="btn btn-danger btn-lg mt-3">
-                  <i className="fa fa-phone"></i> Kontaktieren Sie uns!
+                  <i className="fa fa-phone"></i> Für eine kostenlose Erstberatung
                 </button>
 
               </div>
             </div>
-            <div className="col-lg-6 col-md-12 text-center">
+            {/* <div className="col-lg-6 col-md-12 text-center">
               <img src="../../images/logoMain.jpg" className="img-fluid" alt="Company Logo" style={{ maxWidth: '100%', marginTop: '20px' }} />
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
