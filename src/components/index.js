@@ -24,7 +24,8 @@ const IndexPage = () => {
                 <h1 className="display-4">Zuverlässiger Partner für Heizungs-. Sanitär- und Klimatechnik </h1>
                 <p>Ob Neubauten, Renovierungen oder Wartungsarbeiten - maßgeschneiderte Lösungen im Bereich Heizungs-. Sanitär- und Klimatechnik.</p>
                 <button onClick={() => handleNavigation('/contact')} className="btn btn-danger btn-lg mt-3">
-                  <i className="fa fa-phone"></i> Für eine kostenlose Erstberatung
+                  <i className="fa fa-phone"></i> 
+                    Für eine kostenlose Erstberatung kontaktieren sie uns 
                 </button>
 
               </div>
