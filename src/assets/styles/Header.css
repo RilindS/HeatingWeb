@@ -5,7 +5,7 @@ body {
 }
 
 header {
-    background-color: rgb(18, 4, 142); /* Header background color */
+    background-color: rgb(10, 140, 201); /* Header background color */
     padding: 1px 0; /* Padding around the header */
 }
 
@@ -30,7 +30,7 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 1rem 2rem;
-    background: rgb(75, 4, 175);
+    background: rgb(125, 199, 242);
 }
 
 .navbar ul {
@@ -53,7 +53,7 @@ header {
 
 .nav-link:hover,
 .nav-link:focus {
-    color: #007bff; /* Color on hover/focus */
+    color: #0976b0; /* Color on hover/focus */
     text-decoration: underline; /* Optional: underline on hover/focus */
 }
 
