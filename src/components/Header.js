@@ -35,7 +35,7 @@ const Header = ({ title }) => {
       <div className="header_bottom">
         <div className="container-fluid">
           <nav className="navbar navbar-expand-lg custom_nav-container">
-            <button className="navbar-brand" onClick={() => handleNavigation('/index')}>
+            <button className="navbar-brand" onClick={() => handleNavigation('/weißhaupt')}>
               <span>{title}</span>
             </button>
 
@@ -55,22 +55,22 @@ const Header = ({ title }) => {
             <div className={`collapse navbar-collapse ${isMenuOpen ? 'show' : ''}`} id="navbarSupportedContent">
               <ul className="navbar-nav ml-auto">
                 <li className="nav-item">
-                  <button className="nav-link" onClick={() => handleNavigation('/index')}>
+                  <button className="nav-link" onClick={() => handleNavigation('/weißhaupt')}>
                     Home
                   </button>
                 </li>
                 <li className="nav-item">
-                  <button className="nav-link" onClick={() => handleNavigation('/about')}>
+                  <button className="nav-link" onClick={() => handleNavigation('/notdienst')}>
                     Über uns
                   </button>
                 </li>
                 <li className="nav-item">
-                  <button className="nav-link" onClick={() => handleNavigation('/services')}>
+                  <button className="nav-link" onClick={() => handleNavigation('/bäder')}>
                     Dienstleistungen
                   </button>
                 </li>
                 <li className="nav-item">
-                  <button className="nav-link" onClick={() => handleNavigation('/contact')}>
+                  <button className="nav-link" onClick={() => handleNavigation('/pfullingen')}>
                     Kontakt
                   </button>
                 </li>

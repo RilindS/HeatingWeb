@@ -23,7 +23,7 @@ const IndexPage = () => {
               <div className="detail-box">
                 <h1 className="display-4">Zuverlässiger Partner für Heizungs-. Sanitär- und Klimatechnik </h1>
                 <p>Ob Neubauten, Renovierungen oder Wartungsarbeiten - maßgeschneiderte Lösungen im Bereich Heizungs-. Sanitär- und Klimatechnik.</p>
-                <button onClick={() => handleNavigation('/contact')} className="btn btn-danger btn-lg mt-3">
+                <button onClick={() => handleNavigation('/pfullingen')} className="btn btn-danger btn-lg mt-3">
                   <i className="fa fa-phone"></i> 
                     Für eine kostenlose Erstberatung kontaktieren sie uns 
                 </button>
@@ -62,7 +62,7 @@ const IndexPage = () => {
       <div className="col-md-4">
         <div 
           className="service-card p-4 shadow" 
-          onClick={() => handleNavigation('/sanitar')} 
+          onClick={() => handleNavigation('/sanitär')} 
           style={{ 
             cursor: 'pointer', 
             backgroundColor: '#f7f9fc', 
@@ -80,7 +80,7 @@ const IndexPage = () => {
       <div className="col-md-4">
         <div 
           className="service-card p-4 shadow" 
-          onClick={() => handleNavigation('/wartung')}  
+          onClick={() => handleNavigation('/reutlingen')}  
           style={{ 
             cursor: 'pointer', 
             backgroundColor: '#f7f9fc', 
@@ -109,7 +109,7 @@ const IndexPage = () => {
         <div className="detail-box text-center">
           <h2>Über uns</h2>
           <p>Firma Simnica ist Ihr Experte für die Wartung und Reparatur von Heizungs- und Sanitäranlagen.</p>
-          <button onClick={() => handleNavigation('/about')} className="btn btn-primary">
+          <button onClick={() => handleNavigation('/notdienst')} className="btn btn-primary">
             <i className="fa fa-info-circle"></i> Erfahren Sie mehr
           </button>
         </div>

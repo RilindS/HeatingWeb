@@ -29,7 +29,7 @@ const Wartung = () => {
   return (
     <div className="wartung-container">
       {/* Left-aligned back arrow to return to home page */}
-      <Link to="/index" className="back-arrow">
+      <Link to="/weißhaupt" className="back-arrow">
         <div className="arrow-icon">←</div>
       </Link>
 

@@ -24,14 +24,14 @@ function App() {
         <Header />
         <Routes>
           <Route path="/" element={<Index />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/services" element={<Services />} />
-          <Route path="/footer" element={<Footer />} />
-          <Route path="/index" element={<Index />} />
-          <Route path="/contact" element={<Contact />} />
+          <Route path="/notdienst" element={<About />} />
+          <Route path="/bäder" element={<Services />} />
+          <Route path="/heizungsanlage" element={<Footer />} />
+          <Route path="/weißhaupt" element={<Index />} />
+          <Route path="/pfullingen" element={<Contact />} />
           <Route path="/heizung" element={<Heizung />} />
-          <Route path="/sanitar" element={<Sanitar />} />
-          <Route path="/wartung" element={<Wartung />} />
+          <Route path="/sanitär" element={<Sanitar />} />
+          <Route path="/reutlingen" element={<Wartung />} />
         </Routes>
         <Footer />
       </div>
