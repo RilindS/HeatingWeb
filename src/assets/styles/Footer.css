@@ -62,3 +62,7 @@
   height: 1px;
   background-color: #fff;
 }
+.info_items .item .img-box i.fa-whatsapp {
+  font-size: 24px;
+  color: #ffffff; /* Ngjyra e gjelbër e WhatsApp */
+}
