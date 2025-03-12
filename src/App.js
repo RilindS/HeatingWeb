@@ -8,7 +8,9 @@ import Contact from './components/contactUs';
 import Footer from './components/Footer';
 import Header from './components/Header';
 import Heizung from './components/Heizung';
+import Impressum from './components/Impressum';
 import Index from './components/index';
+import Nutzungsbedingungen from './components/Nutzungsbedingungen';
 import Sanitar from './components/Sanitar';
 import Services from './components/Service';
 import Wartung from './components/Wartung';
@@ -32,6 +34,8 @@ function App() {
           <Route path="/heizung" element={<Heizung />} />
           <Route path="/sanitär" element={<Sanitar />} />
           <Route path="/reutlingen" element={<Wartung />} />
+          <Route path="/impressum" element={<Impressum />} />
+          <Route path="/nutzungsbedingungen" element={<Nutzungsbedingungen />} />
         </Routes>
         <Footer />
       </div>

@@ -8,6 +8,8 @@
     "@testing-library/react": "^13.4.0",
     "@testing-library/user-event": "^13.5.0",
     "bootstrap": "^4.6.2",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
     "emailjs-com": "^3.2.0",
     "font-awesome": "^4.7.0",
     "jquery": "^3.7.1",
