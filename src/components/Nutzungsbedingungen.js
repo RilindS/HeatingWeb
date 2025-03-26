@@ -119,7 +119,7 @@ const Nutzungsbedingungen = () => {
         Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:
       </p>
       <ul>
-        <li><strong>Gendrim Simnica</strong></li>
+        <li><strong>Qendrim Simnica</strong></li>
         <li>Anlagenmechaniker SHK</li>
         <li>August-Lämmle-Straße 21</li>
         <li>Gebäude 44</li>

@@ -18,7 +18,7 @@ const Impressum = () => {
 </div>
       <div className="impressum-section">
         <h2>Impressum</h2>
-        <p>Qëndrim Simnica<br />
+        <p>Qendrim Simnica<br />
         Anlagenmechaniker SHK<br />
         August-Lämmle-Str.21<br />
         Gebäude 44<br />

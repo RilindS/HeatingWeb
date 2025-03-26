@@ -5,6 +5,7 @@ import { Route, BrowserRouter as Router, Routes } from 'react-router-dom';
 import './App.css';
 import About from './components/About';
 import Contact from './components/contactUs';
+import CookieBanner from "./components/CookieBanner"; // Importo CookieBanner
 import Footer from './components/Footer';
 import Header from './components/Header';
 import Heizung from './components/Heizung';
@@ -17,6 +18,8 @@ import Wartung from './components/Wartung';
 
 
 
+
+
 function App() {
   return (
     
@@ -24,6 +27,9 @@ function App() {
       <div className="App">
         
         <Header />
+        
+        {/* Cookie Banner - Vendoset jashtë Routes */}
+        <CookieBanner />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/notdienst" element={<About />} />
