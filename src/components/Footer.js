@@ -1,8 +1,15 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import '../assets/styles/Footer.css';
 
 const Footer = () => {
+  const navigate = useNavigate();
+
+  const handleNavigation = (path) => {
+    window.scrollTo(0, 0); // Scrolls to top
+    navigate(path); // Navigates to the route
+  };
+
   return (
     <footer className="footer_section">
       <section className="info_section">
@@ -70,14 +77,13 @@ const Footer = () => {
         <div className="container">
           <p>
             &copy; <span id="displayDateYear"></span> All Rights Reserved |
-            <Link to="/impressum"> Impressum </Link> |
-            <Link to="/nutzungsbedingungen"> Nutzungsbedingungen </Link>
+            <span className="footer-link" onClick={() => handleNavigation("/impressum")}> Impressum </span> |
+            <span className="footer-link" onClick={() => handleNavigation("/nutzungsbedingungen")}> Nutzungsbedingungen </span>
           </p>
         </div>
       </section>
     </footer>
   );
 };
-
 
 export default Footer;

@@ -66,3 +66,12 @@
   font-size: 24px;
   color: #ffffff; /* Ngjyra e gjelbër e WhatsApp */
 }
+.footer-link {
+  color: #007bff; /* Ngjyra e zakonshme e linqeve */
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.footer-link:hover {
+  color: #0056b3; /* Ngjyra kur vendoset mouse mbi */
+}
