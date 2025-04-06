@@ -48,7 +48,7 @@ const CookieModal = () => {
       <div className="cookie-modal">
         <button className="close-btn" onClick={handleAccept}>×</button>
         <h2>Wir nutzen <span className="highlight">cookies</span></h2>
-        <p>Weishaupt verwendet nur technisch notwendige Cookies auf dieser Website.</p>
+        <p>Simnica verwendet nur technisch notwendige Cookies auf dieser Website.</p>
         <div className="button-group">
           <button className="agree-btn" onClick={handleAccept}>Akzeptieren <span>&#x25B6;</span></button>
           <button className="decline-btn" onClick={handleDecline}>Ablehnen</button>
