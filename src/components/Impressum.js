@@ -28,7 +28,7 @@ const Impressum = () => {
       <div className="impressum-section">
         <h2>Kontakt</h2>
         <p>Telefon: +491749574387<br />
-        E-Mail: simnica-shk@web.de</p>
+        E-Mail: info@simnica-rt.de</p>
       </div>
 
       <div className="impressum-section">

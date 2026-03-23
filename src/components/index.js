@@ -1,6 +1,5 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'font-awesome/css/font-awesome.min.css';
-import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import '../assets/styles/style.css';
 
@@ -103,18 +102,61 @@ const IndexPage = () => {
 
 
 <section className="about_section layout_padding-bottom py-5">
-  <div className="container d-flex justify-content-center">
-    <div className="row justify-content-center">
-      <div className="col-lg-5 col-md-6">
+  {/* TEXT */}
+    <div className="row justify-content-center mt-4">
+      <div className="col-lg-6 col-md-8">
         <div className="detail-box text-center">
           <h2>Über uns</h2>
-          <p>Firma Simnica ist Ihr Experte für die Wartung und Reparatur von Heizungs- und Sanitäranlagen.</p>
-          <button onClick={() => handleNavigation('/notdienst')} className="btn btn-primary">
+          <p>
+            Firma Simnica ist Ihr Experte für die Wartung und Reparatur von
+            Heizungs- und Sanitäranlagen.
+          </p>
+
+          <button
+            onClick={() => handleNavigation('/notdienst')}
+            className="btn btn-primary"
+          >
             <i className="fa fa-info-circle"></i> Erfahren Sie mehr
           </button>
         </div>
       </div>
     </div>
+
+    <div>
+      <p>
+          
+          </p>
+    </div>
+  <div className="container">
+
+    <div className="row align-items-center">
+
+      {/* LOGO */}
+      <div className="col-lg-6 col-12 text-center">
+        <div className="image-card">
+          <img
+            src="/images/logoMain.jpg"
+            className="logo-img"
+            alt="Company Logo"
+          />
+        </div>
+      </div>
+
+      {/* TEAM PHOTO */}
+      <div className="col-lg-6 col-12 text-center">
+        <div className="image-card">
+          <img
+            src="/images/together-image1.jpg"
+            className="team-img"
+            alt="Team"
+          />
+        </div>
+      </div>
+
+    </div>
+
+    
+
   </div>
 </section>
 

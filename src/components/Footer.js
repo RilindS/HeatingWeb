@@ -40,12 +40,12 @@ const Footer = () => {
                     </a>
                   </div>
                   <div className="col-md-2">
-                    <a href="mailto:simnica-shk@web.de">
+                    <a href="mailto:info@simnica-rt.de">
                       <div className="item">
                         <div className="img-box">
                           <i className="fa fa-envelope" aria-hidden="true"></i>
                         </div>
-                        <p>simnica-shk@web.de</p>
+                        <p>info@simnica-rt.de</p>
                       </div>
                     </a>
                   </div>
