@@ -125,7 +125,7 @@ const Nutzungsbedingungen = () => {
         <li>Gebäude 44</li>
         <li>72766 Reutlingen</li>
         <li><strong>Telefon:</strong> +491749574387</li>
-        <li><strong>E-Mail:</strong> simnica-shk@web.de</li>
+        <li><strong>E-Mail:</strong> info@simnica-rt.de</li>
       </ul>
       <p>
         Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten (z. B. Namen, E-Mail-Adressen o. Ä.) entscheidet.

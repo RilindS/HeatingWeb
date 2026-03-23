@@ -25,9 +25,9 @@ const Header = ({ title }) => {
             <a href="/" aria-label="Call us">
               <span>FIRMA SIMNICA</span>
             </a>
-            <a href="mailto:simnica-shk@web.de" aria-label="Email us">
+            <a href="mailto:info@simnica-rt.de" aria-label="Email us">
               <i className="fa fa-envelope" aria-hidden="true"></i>
-              <span>simnica-shk@web.de</span>
+              <span>info@simnica-rt.de</span>
             </a>
           </div>
         </div>
