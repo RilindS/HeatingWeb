@@ -1,4 +1,3 @@
-import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import '../assets/styles/Footer.css';
 
@@ -20,12 +19,12 @@ const Footer = () => {
               <div className="info_items">
                 <div className="row justify-content-center text-center">
                   <div className="col-md-2">
-                    <a href="https://www.google.com/maps/place/August-L%C3%A4mmle-Stra%C3%9Fe+21,+72766+Reutlingen,+Germany">
+                    <a href="https://www.google.com/maps/place/Hermann-Kurz-Stra%C3%9Fe+25,+72762+Reutlingen,+Germany">
                       <div className="item">
                         <div className="img-box">
                           <i className="fa fa-map-marker" aria-hidden="true"></i>
                         </div>
-                        <p>August-Lämmle-Straße 21, 72766 Reutlingen</p>
+                        <p>Hermann-Kurz-Straße 25, 72762 Reutlingen</p>
                       </div>
                     </a>
                   </div>
