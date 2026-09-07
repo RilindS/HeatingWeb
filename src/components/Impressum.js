@@ -3,7 +3,7 @@ import '../assets/styles/Impressum.css';
 
 const Impressum = () => {
   return (
-    <div className="impressum-container">
+    <div className="impressum-container legal-page">
       <h1>Ihr Impressum</h1>
     <p>
         Im Folgenden finden Sie die Textdaten für Ihr persönliches Website-Impressum gemäß der von Ihnen getätigten Angaben. 

@@ -3,81 +3,83 @@ import '../assets/styles/Footer.css';
 
 const Footer = () => {
   const navigate = useNavigate();
+  const year = new Date().getFullYear();
 
   const handleNavigation = (path) => {
-    window.scrollTo(0, 0); // Scrolls to top
-    navigate(path); // Navigates to the route
+    window.scrollTo(0, 0);
+    navigate(path);
   };
 
   return (
     <footer className="footer_section">
       <section className="info_section">
         <div className="container">
-          <h4>Get In Touch</h4>
-          <div className="row">
-            <div className="col-lg-10 mx-auto">
-              <div className="info_items">
-                <div className="row justify-content-center text-center">
-                  <div className="col-md-2">
-                    <a href="https://www.google.com/maps/place/Hermann-Kurz-Stra%C3%9Fe+25,+72762+Reutlingen,+Germany">
-                      <div className="item">
-                        <div className="img-box">
-                          <i className="fa fa-map-marker" aria-hidden="true"></i>
-                        </div>
-                        <p>Hermann-Kurz-Straße 25, 72762 Reutlingen</p>
-                      </div>
-                    </a>
+          <div className="footer-grid">
+            <div className="footer-brand">
+              <h4>Get In Touch</h4>
+              <p>Firma Simnica ist Ihr Experte für die Wartung und Reparatur von Heizungs- und Sanitäranlagen.</p>
+            </div>
+            <div className="info_items">
+              <a href="https://www.google.com/maps/place/Hermann-Kurz-Stra%C3%9Fe+25,+72762+Reutlingen,+Germany">
+                <div className="item">
+                  <div className="img-box">
+                    <i className="fa fa-map-marker" aria-hidden="true"></i>
                   </div>
-                  <div className="col-md-2">
-                    <a href="tel:+4915754652558">
-                      <div className="item">
-                        <div className="img-box">
-                          <i className="fa fa-phone" aria-hidden="true"></i>
-                        </div>
-                        <p>+49 15754652558</p>
-                      </div>
-                    </a>
-                  </div>
-                  <div className="col-md-2">
-                    <a href="mailto:info@simnica-rt.de">
-                      <div className="item">
-                        <div className="img-box">
-                          <i className="fa fa-envelope" aria-hidden="true"></i>
-                        </div>
-                        <p>info@simnica-rt.de</p>
-                      </div>
-                    </a>
-                  </div>
-                  <div className="col-md-2">
-                    <a href="https://www.instagram.com/simnica.shk/">
-                      <div className="item">
-                        <div className="img-box">
-                          <i className="fa fa-instagram" aria-hidden="true"></i>
-                        </div>
-                        <p>Instagram</p>
-                      </div>
-                    </a>
-                  </div>
-                  <div className="col-md-2">
-                    <a href="https://wa.me/4915754652558" target="_blank" rel="noopener noreferrer">
-                      <div className="item">
-                        <div className="img-box">
-                          <i className="fa fa-whatsapp" aria-hidden="true"></i>
-                        </div>
-                        <p>WhatsApp</p>
-                      </div>
-                    </a>
-                  </div>
+                  <p>Hermann-Kurz-Straße 25, 72762 Reutlingen</p>
                 </div>
-              </div>
+              </a>
+              <a href="tel:+4915754652558">
+                <div className="item">
+                  <div className="img-box">
+                    <i className="fa fa-phone" aria-hidden="true"></i>
+                  </div>
+                  <p>+49 15754652558</p>
+                </div>
+              </a>
+              <a href="mailto:info@simnica-rt.de">
+                <div className="item">
+                  <div className="img-box">
+                    <i className="fa fa-envelope" aria-hidden="true"></i>
+                  </div>
+                  <p>info@simnica-rt.de</p>
+                </div>
+              </a>
+              <a href="https://www.instagram.com/simnica.shk/">
+                <div className="item">
+                  <div className="img-box">
+                    <i className="fa fa-instagram" aria-hidden="true"></i>
+                  </div>
+                  <p>Instagram</p>
+                </div>
+              </a>
+              <a href="https://wa.me/4915754652558" target="_blank" rel="noopener noreferrer">
+                <div className="item">
+                  <div className="img-box">
+                    <i className="fa fa-whatsapp" aria-hidden="true"></i>
+                  </div>
+                  <p>WhatsApp</p>
+                </div>
+              </a>
             </div>
           </div>
         </div>
-        <div className="container">
+        <div className="container footer-legal">
           <p>
-            &copy; <span id="displayDateYear"></span> All Rights Reserved |
-            <span className="footer-link" onClick={() => handleNavigation("/impressum")}> Impressum </span> |
-            <span className="footer-link" onClick={() => handleNavigation("/nutzungsbedingungen")}> Nutzungsbedingungen </span>
+            &copy; <span id="displayDateYear">{year}</span> All Rights Reserved |
+            <span
+              className="footer-link"
+              role="link"
+              tabIndex={0}
+              onClick={() => handleNavigation("/impressum")}
+              onKeyDown={(e) => e.key === "Enter" && handleNavigation("/impressum")}
+            > Impressum </span> |
+            <span
+              className="footer-link"
+              role="link"
+              tabIndex={0}
+              onClick={() => handleNavigation("/nutzungsbedingungen")}
+              onKeyDown={(e) => e.key === "Enter" && handleNavigation("/nutzungsbedingungen")}
+            > Nutzungsbedingungen </span>
           </p>
         </div>
       </section>

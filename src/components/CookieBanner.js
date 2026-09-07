@@ -45,9 +45,9 @@ const CookieModal = () => {
 
   return (
     <div className="cookie-modal-overlay">
-      <div className="cookie-modal">
-        <button className="close-btn" onClick={handleAccept}>×</button>
-        <h2>Wir nutzen <span className="highlight">cookies</span></h2>
+      <div className="cookie-modal" role="dialog" aria-modal="true" aria-labelledby="cookie-heading">
+        <button className="close-btn" onClick={handleAccept} aria-label="Schließen">×</button>
+        <h2 id="cookie-heading">Wir nutzen <span className="highlight">cookies</span></h2>
         <p>Simnica verwendet nur technisch notwendige Cookies auf dieser Website.</p>
         <div className="button-group">
           <button className="agree-btn" onClick={handleAccept}>Akzeptieren <span>&#x25B6;</span></button>

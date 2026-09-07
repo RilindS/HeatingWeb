@@ -3,7 +3,7 @@ import '../assets/styles/Nutzungsbedingungen.css';
 
 const Nutzungsbedingungen = () => {
   return (
-    <div className="nutzungsbedingungen-container">
+    <div className="nutzungsbedingungen-container legal-page">
       <h1>Ihre Datenschutzerklärung</h1>
       <p>
         Im Folgenden finden Sie die Textdaten für Ihre persönliche Datenschutzerklärung für Ihre Website gemäß der von Ihnen getätigten Angaben. Sofern Sie in Ihrer Website einen Eingabe-Editor für Ihre Inhalte nutzen, können Sie den folgenden Text direkt herauskopieren und dort einfügen.

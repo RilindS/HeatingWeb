@@ -1,20 +1,31 @@
 .info_section {
-  padding: 15px 0;
-  background-color: #0a0f43;
-  text-align: center;
-  color: #fff;
+  padding: 3.25rem 0 1.35rem;
+  background-color: var(--color-ink);
+  color: #f5f0ea;
 }
 
 .info_section h4 {
-  text-transform: uppercase;
-  font-weight: bold;
-  margin-bottom: 25px;
+  font-family: var(--font-serif);
+  text-transform: none;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #fffaf3;
+}
+
+.footer-brand p {
+  color: #cfc8be;
+  max-width: 28rem;
+  margin-bottom: 1.75rem;
+}
+
+.footer-grid {
+  text-align: left;
 }
 
 .info_items {
-  display: flex;
-  justify-content: space-around;
-  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.75rem;
 }
 
 .info_items a {
@@ -25,53 +36,75 @@
 .info_items .item {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
-  position: relative;
+  align-items: flex-start;
+  padding: 0.4rem 0 0.8rem;
 }
 
 .info_items .item .img-box {
-  width: 80px;
-  height: 80px;
-  border-radius: 100%;
-  background-color: #0355cc;
-  color: #ffffff;
-  text-align: center;
-  line-height: 80px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: background var(--ease);
 }
 
 .info_items .item .img-box i {
-  font-size: 24px;
+  font-size: 16px;
+  line-height: 1;
 }
 
 .info_items .item p {
-  margin-top: 15px;
-  color: #fff;
+  margin-top: 0.7rem;
+  color: #e7e0d6;
   margin-bottom: 0;
+  font-size: 0.88rem;
 }
 
 .info_items .item:hover .img-box {
-  background-color: #ff8a1d;
+  background-color: var(--color-accent);
 }
 
-.info_items .item::before {
-  content: "";
-  position: absolute;
-  top: 90px; 
-  width: 70px; 
-  height: 1px;
-  background-color: #fff;
-}
 .info_items .item .img-box i.fa-whatsapp {
-  font-size: 24px;
-  color: #ffffff; /* Ngjyra e gjelbër e WhatsApp */
+  color: #ffffff;
 }
+
+.footer-legal {
+  text-align: left;
+}
+
+.footer-legal p {
+  margin: 1.5rem 0 0;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #a8a29e;
+  font-size: 0.86rem;
+}
+
 .footer-link {
-  color: #007bff; /* Ngjyra e zakonshme e linqeve */
-  text-decoration: underline;
+  color: #fdba74;
+  text-decoration: none;
   cursor: pointer;
 }
 
-.footer-link:hover {
-  color: #0056b3; /* Ngjyra kur vendoset mouse mbi */
+.footer-link:hover,
+.footer-link:focus {
+  color: #fff;
+  text-decoration: underline;
+}
+
+@media (max-width: 991px) {
+  .info_items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .info_items {
+    grid-template-columns: 1fr;
+  }
 }

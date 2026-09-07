@@ -1,25 +1,22 @@
 import React, { useState } from 'react';
 import { Button, Modal } from 'react-bootstrap';
-import { Link } from 'react-router-dom'; // Import Link for navigation
-import '../assets/styles/Wartung.css'; // Import the CSS file for styling
+import { Link } from 'react-router-dom';
+import '../assets/styles/Wartung.css';
 
 const Wartung = () => {
   const [showModal, setShowModal] = useState(false);
   const [selectedImages, setSelectedImages] = useState([]);
 
-  // Handle when an image is clicked
   const handleShowModal = (images) => {
     setSelectedImages(images);
     setShowModal(true);
   };
 
-  // Handle closing the modal
   const handleCloseModal = () => {
     setShowModal(false);
     setSelectedImages([]);
   };
 
-  // Data for images in each modal (group of images per modal)
   const imagesGroup1 = [
     '../../images/Wartung4.jpg',
     '../../images/Wartung6.jpg',
@@ -27,42 +24,50 @@ const Wartung = () => {
   ];
 
   return (
-    <div className="wartung-container">
-      {/* Left-aligned back arrow to return to home page */}
-      <Link to="/weißhaupt" className="back-arrow">
-        <div className="arrow-icon">←</div>
+    <div className="wartung-container work-page">
+      <Link to="/weißhaupt" className="back-link">
+        ← Zurück
       </Link>
 
-      <h1>Wartung</h1>
-      <p>Firma Simnica ist Ihr Experte für die Wartung und Reparatur von Heizungs- und Sanitäranlagen.</p>
+      <div className="page-hero">
+        <span className="eyebrow">Wartung</span>
+        <h1>Wartung</h1>
+        <p>Firma Simnica ist Ihr Experte für die Wartung und Reparatur von Heizungs- und Sanitäranlagen.</p>
+      </div>
 
-      <div className="image-gallery">
-        {/* First image */}
+      <div className="image-gallery gallery-grid">
         <img
           src="../../images/Wartung4.jpg"
           alt="Wartung Bild 1"
           className="responsive-image"
-          onClick={() => handleShowModal(imagesGroup1)} // Open first modal
+          loading="lazy"
+          role="button"
+          tabIndex={0}
+          onClick={() => handleShowModal(imagesGroup1)}
+          onKeyDown={(e) => e.key === 'Enter' && handleShowModal(imagesGroup1)}
         />
-
-        {/* Second image */}
         <img
           src="../../images/Wartung6.jpg"
           alt="Wartung Bild 2"
           className="responsive-image"
-          onClick={() => handleShowModal(imagesGroup1)} // Open second modal
+          loading="lazy"
+          role="button"
+          tabIndex={0}
+          onClick={() => handleShowModal(imagesGroup1)}
+          onKeyDown={(e) => e.key === 'Enter' && handleShowModal(imagesGroup1)}
         />
-
-        {/* Third image */}
         <img
           src="../../images/Wartung7.png"
           alt="Wartung Bild 3"
           className="responsive-image"
-          onClick={() => handleShowModal(imagesGroup1)} // Open third modal
+          loading="lazy"
+          role="button"
+          tabIndex={0}
+          onClick={() => handleShowModal(imagesGroup1)}
+          onKeyDown={(e) => e.key === 'Enter' && handleShowModal(imagesGroup1)}
         />
       </div>
 
-      {/* Modal to display the selected images */}
       <Modal show={showModal} onHide={handleCloseModal} centered size="lg">
         <Modal.Header closeButton>
           <Modal.Title>Bilder ansehen</Modal.Title>
