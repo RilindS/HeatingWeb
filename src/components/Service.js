@@ -1,5 +1,3 @@
-import 'bootstrap/dist/css/bootstrap.min.css';
-import 'font-awesome/css/font-awesome.min.css';
 import React, { useState } from 'react';
 import { Button, Modal } from 'react-bootstrap';
 import '../assets/styles/Services.css';
@@ -15,7 +13,6 @@ const Services = () => {
 
   const handleClose = () => setShowModal(false);
 
-  // Data for images related to each service
   const serviceImages = {
     heizung: [
       '../../images/Heating1.jpg',
@@ -27,26 +24,23 @@ const Services = () => {
       '../../images/Wasser2.jpg',
       '../../images/Wasser1.jpg'
     ],
-    wartung: [ 
+    wartung: [
       '../../images/Nxemja1.jpg',
       '../../images/Nxemja2.jpg',
-      // '../../images/heizungImage3.jpg'
     ],
   };
 
   return (
     <div>
-      <div className="hero_area"></div>
-
       <section className="service_section layout_padding">
         <div className="container">
           <div className="heading_container heading_center">
+            <span className="eyebrow">FIRMA SIMNICA</span>
             <h2>Dienstleistungen</h2>
-            <span>FIRMA SIMNICA</span>
           </div>
           <div className="row">
             <div className="col-sm-6 col-md-4 mx-auto">
-              <div className="box" onClick={() => handleShowImages('heizung')}>
+              <div className="box" onClick={() => handleShowImages('heizung')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && handleShowImages('heizung')}>
                 <div className="img-box1">
                   <img src="images/heater.png" alt="Heizung" />
                 </div>
@@ -63,7 +57,7 @@ const Services = () => {
               </div>
             </div>
             <div className="col-sm-6 col-md-4 mx-auto">
-              <div className="box" onClick={() => handleShowImages('wasser')}>
+              <div className="box" onClick={() => handleShowImages('wasser')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && handleShowImages('wasser')}>
                 <div className="img-box1">
                   <img src="images/s3.png" alt="Wasser" />
                 </div>
@@ -81,7 +75,7 @@ const Services = () => {
               </div>
             </div>
             <div className="col-sm-6 col-md-4 mx-auto">
-              <div className="box" onClick={() => handleShowImages('wartung')}>
+              <div className="box" onClick={() => handleShowImages('wartung')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && handleShowImages('wartung')}>
                 <div className="img-box1">
                   <img src="images/s1.png" alt="Wartung" />
                 </div>
@@ -101,7 +95,6 @@ const Services = () => {
         </div>
       </section>
 
-      {/* Modal to display images */}
       <Modal show={showModal} onHide={handleClose} className="custom-modal" centered>
         <Modal.Header closeButton>
           <Modal.Title className="modal-title-center">Bilder für {selectedService === 'heizung' ? 'Heizung' : selectedService === 'wasser' ? 'Wasser' : 'Wartung'}</Modal.Title>
@@ -110,7 +103,7 @@ const Services = () => {
           <div className="row">
             {selectedService && serviceImages[selectedService].map((imgSrc, index) => (
               <div key={index} className="col-md-4">
-                <img src={imgSrc} alt={selectedService} className="img-fluid" />
+                <img src={imgSrc} alt={selectedService} className="img-fluid" loading="lazy" />
               </div>
             ))}
           </div>

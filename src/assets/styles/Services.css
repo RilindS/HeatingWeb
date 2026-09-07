@@ -1,43 +1,65 @@
-/* Services.css */
-.services {
-  background-color: #007bff;
-    padding: 2rem 1rem;
-    text-align: center;
-  }
-  
-  .services-content {
-    background-color: #007bff;
-    display: flex;
-    justify-content: space-around;
-    margin-top: 2rem;
-  }
- /* Services.css */
+.service_section {
+  padding: 3.5rem 0 4.5rem;
+}
 
-/* Existing styles... */
+.heading_container {
+  text-align: center;
+  margin-bottom: 2.25rem;
+}
 
+.service_section .box {
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  padding: 1.6rem 1.3rem 1.4rem;
+  height: 100%;
+  margin-bottom: 1.5rem;
+  cursor: pointer;
+  transition: transform var(--ease), box-shadow var(--ease);
+}
+
+.service_section .box:hover,
+.service_section .box:focus {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  outline: none;
+}
+
+.img-box1 {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 1rem;
+}
+
+.img-box1 img,
 .img-box img {
-  width: 200px; 
-  height: 20px; 
-  object-fit: fill; 
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
 }
 
-.img-box1 img {
-  width: 230px; 
-  height: 230px; 
-  object-fit: cover; 
+.service_section .detail-box h5 {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  margin-bottom: 0.65rem;
+  text-align: left;
 }
 
+.service_section .detail-box p {
+  text-align: left;
+  margin-bottom: 0;
+}
 
 .modal-body img {
-  width: 100%; 
-  height: auto;
-  max-width: 600px; 
-  margin: 0 auto; 
+  width: 1000%;
+  height: 400px;
+  object-fit: cover;
+  margin: 0 auto 0.75rem;
+  border-radius: var(--radius-md);
 }
 
 .custom-modal .modal-dialog {
-  max-width: 90%;
-  width: 90%; 
+  max-width: min(920px, 92vw);
 }
 
 .custom-modal .modal-body {
@@ -45,15 +67,7 @@
   overflow-y: auto;
 }
 
-.custom-modal .img-fluid {
-  margin-top: 15px;
-  padding: 5px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
-
 .modal-title-center {
   width: 100%;
-  text-align: center;
-  text-transform: uppercase;
+  text-align: left;
 }
-

@@ -1,35 +1,9 @@
-/* Hero.css */
+/* Legacy hero utilities kept for compatibility */
 .hero {
-    height: 400px;
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    text-align: center;
-  }
-  
-  .hero-content {
-    background: rgba(0, 0, 0, 0.5);
-    padding: 1rem;
-  }
-  
-  .hero-content h1 {
-    margin-bottom: 1rem;
-  }
-  
-  .hero-content p {
-    margin-bottom: 1.5rem;
-  }
-  
-  .special-offers-btn,
-  .testimonials-btn {
-    background: #007bff;
-    border: none;
-    padding: 0.5rem 1rem;
-    margin: 0.5rem;
-    cursor: pointer;
-    color: white;
-  }
-  
+  min-height: 420px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

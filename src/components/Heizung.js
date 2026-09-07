@@ -1,77 +1,79 @@
 import React, { useState } from 'react';
 import { Button, Modal } from 'react-bootstrap';
-import { Link } from 'react-router-dom'; // Import Link for navigation
-import '../assets/styles/Heizung.css'; // Import the CSS file for styling
+import { Link } from 'react-router-dom';
+import '../assets/styles/Heizung.css';
 
 const Heizung = () => {
   const [showModal, setShowModal] = useState(false);
   const [selectedImages, setSelectedImages] = useState([]);
 
-  // Handle when an image is clicked
   const handleShowModal = (images) => {
     setSelectedImages(images);
     setShowModal(true);
   };
 
-  // Handle closing the modal
   const handleCloseModal = () => {
     setShowModal(false);
     setSelectedImages([]);
   };
 
-  // Data for images in each modal (group of images per modal)
   const imagesGroup1 = [
     '../../images/Haizung5.jpg',
-    // '../../images/Haizung2.png',
   ];
 
   const imagesGroup2 = [
     '../../images/Haizung5.jpg',
-    // '../../images/Haizung1.png',
   ];
 
   const imagesGroup3 = [
     '../../images/Haizung5.jpg',
-    // '../../images/Haizung2.png',
   ];
 
   return (
-    <div className="heizung-container">
-      {/* Left-aligned back arrow to return to home page */}
-      <Link to="/weißhaupt" className="back-arrow">
-        <div className="arrow-icon">←</div>
+    <div className="heizung-container work-page">
+      <Link to="/weißhaupt" className="back-link">
+        ← Zurück
       </Link>
 
-      <h1>Heizung</h1>
-      <p>Professionelle Heizsystemlösungen für Neubauten und Sanierung.</p>
-
-      <div className="image-gallery">
-        {/* First image */}
-        <img
-          src="../../images/Haizung1.png"
-          alt="Heizung Bild 1"
-          className="responsive-image"
-          onClick={() => handleShowModal(imagesGroup1)} // Open first modal
-        />
-
-        {/* Second image */}
-        <img
-          src="../../images/Haizung2.png"
-          alt="Heizung Bild 2"
-          className="responsive-image"
-          onClick={() => handleShowModal(imagesGroup2)} // Open second modal
-        />
-
-        {/* Third image */}
-        <img
-          src="../../images/Heating2.jpg"
-          alt="Heizung Bild 3"
-          className="responsive-image"
-          onClick={() => handleShowModal(imagesGroup3)} // Open third modal
-        />
+      <div className="page-hero">
+        <span className="eyebrow">Heizung</span>
+        <h1>Heizung</h1>
+        <p>Professionelle Heizsystemlösungen für Neubauten und Sanierung.</p>
       </div>
 
-      {/* Modal to display the selected images */}
+      <div className="image-gallery gallery-grid">
+          <img
+            src="../../images/Haizung1.png"
+            alt="Heizung Bild 1"
+            className="responsive-image"
+            role="button"
+          tabIndex={0}
+          loading="lazy"
+          onClick={() => handleShowModal(imagesGroup1)}
+          onKeyDown={(e) => e.key === 'Enter' && handleShowModal(imagesGroup1)}
+        />
+          <img
+            src="../../images/Haizung2.png"
+            alt="Heizung Bild 2"
+            className="responsive-image"
+            loading="lazy"
+            role="button"
+            tabIndex={0}
+            onClick={() => handleShowModal(imagesGroup2)}
+            onKeyDown={(e) => e.key === 'Enter' && handleShowModal(imagesGroup2)}
+          />
+          <img
+            src="../../images/Heating2.jpg"
+            alt="Heizung Bild 3"
+            className="responsive-image"
+            loading="lazy"
+            role="button"
+            tabIndex={0}
+            onClick={() => handleShowModal(imagesGroup3)}
+            onKeyDown={(e) => e.key === 'Enter' && handleShowModal(imagesGroup3)}
+          />
+      </div>
+
       <Modal show={showModal} onHide={handleCloseModal} centered size="lg">
         <Modal.Header closeButton>
           <Modal.Title>Bilder ansehen</Modal.Title>
