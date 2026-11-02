@@ -25,7 +25,7 @@ const Footer = () => {
                   <div className="img-box">
                     <i className="fa fa-map-marker" aria-hidden="true"></i>
                   </div>
-                  <p>Hermann-Kurz-Straße 25, 72762 Reutlingen</p>
+                  <p>Zeppelinstrasse 27, 72793 Pfullingen</p>
                 </div>
               </a>
               <a href="tel:+4915754652558">
