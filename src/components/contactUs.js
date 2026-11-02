@@ -1,5 +1,5 @@
 import emailjs from 'emailjs-com';
-import React, { useState } from 'react';
+import { useState } from 'react';
 import '../assets/styles/contactUs.css';
 
 const ContactUs = () => {
@@ -124,8 +124,8 @@ const ContactUs = () => {
               <aside className="contact-aside">
                 <h3>Get In Touch</h3>
                 <p>
-                  <a href="https://www.google.com/maps/place/Hermann-Kurz-Stra%C3%9Fe+25,+72762+Reutlingen,+Germany">
-                    Hermann-Kurz-Straße 25, 72762 Reutlingen
+                  <a href="https://www.google.com/maps/place/Zeppelinstrasse+27,+72793+Pfullingen,+Germany">
+                    Zeppelinstrasse 27, 72793 Pfullingen
                   </a>
                 </p>
                 <p><a href="tel:+4915754652558">+49 15754652558</a></p>

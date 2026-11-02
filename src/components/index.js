@@ -142,7 +142,7 @@ const IndexPage = () => {
         <div className="container text-center">
           <span className="eyebrow" style={{ color: '#fdba74' }}>Kontakt</span>
           <h2>Für eine kostenlose Erstberatung kontaktieren sie uns</h2>
-          <p>Hermann-Kurz-Straße 25, 72762 Reutlingen · info@simnica-rt.de</p>
+          <p>Zeppelinstrasse 27, 72793 Pfullingen · info@simnica-rt.de</p>
           <button onClick={() => handleNavigation('/pfullingen')} className="btn btn-danger">
             Kontaktieren Sie uns
           </button>
