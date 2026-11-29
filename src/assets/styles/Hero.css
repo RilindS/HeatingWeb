@@ -1,9 +1,0 @@
-/* Legacy hero utilities kept for compatibility */
-.hero {
-  min-height: 420px;
-  background-size: cover;
-  background-position: center;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}

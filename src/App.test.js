@@ -1,8 +1,8 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders the home page with the main heading and navigation', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByRole('heading', { level: 1, name: /Zuverlässiger Partner/i })).toBeInTheDocument();
+  expect(screen.getByRole('navigation', { name: /Hauptnavigation/i })).toBeInTheDocument();
 });
