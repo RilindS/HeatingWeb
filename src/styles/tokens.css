@@ -1,0 +1,46 @@
+:root {
+  /* Brand palette – derived from the Simnica mark: water blue, heat red, sun yellow on deep navy */
+  --navy-950: #08111f;
+  --navy-900: #0c1626;
+  --navy-800: #12233b;
+  --navy-700: #1b3252;
+  --paper: #f4f2ed;
+  --paper-2: #ebe8e0;
+  --white: #ffffff;
+  --ink: #0c1626;
+  --muted: #566170;
+  --line: #dedbd2;
+  --line-dark: rgba(255, 255, 255, 0.14);
+  --heat: #c0392b;
+  --heat-dark: #a02f23;
+  --water: #2c74b3;
+  --gold: #f2c94c;
+  --ok: #176b3a;
+  --ok-bg: #e7f4ec;
+  --err: #a32117;
+  --err-bg: #fbeceb;
+
+  /* Type */
+  --font-display: 'Archivo Variable', 'Archivo', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Layout */
+  --container: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --section-y: clamp(4rem, 9vw, 7.5rem);
+  --header-h: 76px;
+  --radius: 4px;
+  --radius-lg: 14px;
+
+  /* Elevation & motion */
+  --shadow-sm: 0 1px 2px rgba(12, 22, 38, 0.06);
+  --shadow-md: 0 12px 32px rgba(12, 22, 38, 0.1);
+  --shadow-lg: 0 28px 64px rgba(8, 17, 31, 0.28);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (max-width: 991px) {
+  :root {
+    --header-h: 68px;
+  }
+}

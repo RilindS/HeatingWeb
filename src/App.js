@@ -1,52 +1,49 @@
-import 'bootstrap/dist/css/bootstrap.min.css';
-import 'bootstrap/dist/js/bootstrap.bundle.min';
-import 'font-awesome/css/font-awesome.min.css';
-import React from 'react';
-import { Route, BrowserRouter as Router, Routes } from 'react-router-dom';
-import './assets/styles/theme.css';
-import './assets/styles/responsive.css';
-import './App.css';
-import About from './components/About';
-import Contact from './components/contactUs';
-import CookieBanner from "./components/CookieBanner";
-import Footer from './components/Footer';
-import Header from './components/Header';
-import Heizung from './components/Heizung';
-import Impressum from './components/Impressum';
-import Index from './components/index';
-import Nutzungsbedingungen from './components/Nutzungsbedingungen';
-import Sanitar from './components/Sanitar';
-import ScrollToTop from './components/ScrollToTop';
-import Services from './components/Service';
-import Wartung from './components/Wartung';
+import { lazy, Suspense } from 'react';
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { ROUTES } from './data/site';
+import CookieBanner from './components/layout/CookieBanner';
+import Footer from './components/layout/Footer';
+import Header from './components/layout/Header';
+import RouteEffects from './components/layout/RouteEffects';
+import Home from './pages/Home';
 
-function App() {
+// Everything except the landing page is split into its own chunk.
+const About = lazy(() => import('./pages/About'));
+const Services = lazy(() => import('./pages/Services'));
+const ServiceDetail = lazy(() => import('./pages/ServiceDetail'));
+const Contact = lazy(() => import('./pages/Contact'));
+const Impressum = lazy(() => import('./pages/Impressum'));
+const Datenschutz = lazy(() => import('./pages/Datenschutz'));
+
+export default function App() {
   return (
-    <Router>
-      <div className="App">
-        <a className="skip-link" href="#main-content">Zum Inhalt springen</a>
-        <Header />
-        <CookieBanner />
-        <ScrollToTop />
-        <main id="main-content" className="site-main">
+    <BrowserRouter>
+      <a className="skip-link" href="#main-content">
+        Zum Inhalt springen
+      </a>
+      <Header />
+      <main id="main-content" className="site-main" tabIndex={-1}>
+        <Suspense fallback={<div className="route-fallback" aria-busy="true" />}>
           <Routes>
-            <Route path="/" element={<Index />} />
-            <Route path="/notdienst" element={<About />} />
-            <Route path="/bäder" element={<Services />} />
-            <Route path="/heizungsanlage" element={<Footer />} />
-            <Route path="/weißhaupt" element={<Index />} />
-            <Route path="/pfullingen" element={<Contact />} />
-            <Route path="/heizung" element={<Heizung />} />
-            <Route path="/sanitär" element={<Sanitar />} />
-            <Route path="/reutlingen" element={<Wartung />} />
-            <Route path="/impressum" element={<Impressum />} />
-            <Route path="/nutzungsbedingungen" element={<Nutzungsbedingungen />} />
+            <Route path={ROUTES.home} element={<Home />} />
+            <Route path={ROUTES.about} element={<About />} />
+            <Route path={ROUTES.services} element={<Services />} />
+            <Route path={ROUTES.heating} element={<ServiceDetail id="heizung" />} />
+            <Route path={ROUTES.sanitary} element={<ServiceDetail id="sanitaer" />} />
+            <Route path={ROUTES.maintenance} element={<ServiceDetail id="wartung" />} />
+            <Route path={ROUTES.contact} element={<Contact />} />
+            <Route path={ROUTES.imprint} element={<Impressum />} />
+            <Route path={ROUTES.privacy} element={<Datenschutz />} />
+            {/* Legacy URLs that previously rendered duplicate or wrong content */}
+            <Route path="/weißhaupt" element={<Navigate to={ROUTES.home} replace />} />
+            <Route path="/heizungsanlage" element={<Navigate to={ROUTES.heating} replace />} />
+            <Route path="*" element={<Navigate to={ROUTES.home} replace />} />
           </Routes>
-        </main>
-        <Footer />
-      </div>
-    </Router>
+        </Suspense>
+      </main>
+      <Footer />
+      <CookieBanner />
+      <RouteEffects />
+    </BrowserRouter>
   );
 }
-
-export default App;
